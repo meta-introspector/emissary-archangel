@@ -787,5 +787,9 @@
     "collisions": [
       "GroupConfig.rkMatroid"
     ]
+  },
+  "GroupConfig/Germ/Variety.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T10:59:50.892Z"
   }
 }
