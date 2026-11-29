@@ -1,0 +1,414 @@
+{
+  "DG/Algebra/Constructions.lean": {
+    "checkedAt": "2026-11-29T10:29:44.138Z",
+    "collisions": [
+      "DG.Decomposition.mapAux",
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Algebra/Equiv.lean": {
+    "checkedAt": "2026-11-29T10:30:51.100Z",
+    "collisions": [
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Algebra/Hom.lean": {
+    "checkedAt": "2026-11-29T10:30:59.341Z",
+    "collisions": [
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Algebra/RegradingDivisionModuleCat.lean": {
+    "checkedAt": "2026-11-29T10:34:49.185Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Bigraded/DegreeZero.lean": {
+    "checkedAt": "2026-11-29T11:00:43.927Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Abelian.lean": {
+    "checkedAt": "2026-11-29T11:26:20.264Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Coproducts.lean": {
+    "checkedAt": "2026-11-29T11:27:44.173Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Restriction.lean": {
+    "checkedAt": "2026-11-29T12:04:16.776Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Schnurer.lean": {
+    "checkedAt": "2026-11-29T12:04:36.720Z",
+    "collisions": [
+      "DG.CellTower"
+    ]
+  },
+  "DG/Category/Derived/TensorIso.lean": {
+    "checkedAt": "2026-11-29T13:03:35.750Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/ConeCochain.lean": {
+    "checkedAt": "2026-11-29T13:06:14.291Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/HomShift.lean": {
+    "checkedAt": "2026-11-29T13:39:35.275Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/Precomp.lean": {
+    "checkedAt": "2026-11-29T14:12:38.342Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Module.lean": {
+    "checkedAt": "2026-11-29T14:15:20.870Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Resolution/Lifting.lean": {
+    "checkedAt": "2026-11-29T14:16:50.774Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Weight.lean": {
+    "checkedAt": "2026-11-29T15:08:43.600Z",
+    "collisions": [
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Compact/Thick.lean": {
+    "checkedAt": "2026-11-29T15:09:24.505Z",
+    "collisions": [
+      "DG.IsThick",
+      "DG.exact_directSum_map"
+    ]
+  },
+  "DG/Derived/ExternalTensorCompact.lean": {
+    "checkedAt": "2026-11-29T15:09:56.578Z",
+    "collisions": [
+      "DG.IsThick"
+    ]
+  },
+  "DG/Derived/LocalizationCoproducts.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T15:45:00.960Z"
+  },
+  "DG/Derived/Perfect.lean": {
+    "checkedAt": "2026-11-29T15:45:07.279Z",
+    "collisions": [
+      "DG.exact_directSum_map"
+    ]
+  },
+  "DG/Derived/TStructure.lean": {
+    "checkedAt": "2026-11-29T15:45:12.881Z",
+    "collisions": [
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Bigraded/Basic.lean": {
+    "checkedAt": "2026-11-29T10:29:47.191Z",
+    "collisions": [
+      "DirectSum.Decomposition.coe_decompose_reindex",
+      "DG.decompose_decompose_coeAddMonoidHom_inf",
+      "DG.isInternal_comap",
+      "DG.coe_decompose_comap",
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Bigraded/ModuleCat.lean": {
+    "checkedAt": "2026-11-29T10:30:25.103Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Bigraded/TriangulatedAction.lean": {
+    "checkedAt": "2026-11-29T10:38:19.143Z",
+    "collisions": [
+      "DG.exact_directSum_map",
+      "DG.TriangulatedIntAction",
+      "DG.K0.relations"
+    ]
+  },
+  "DG/Category/Homotopy/ConeComp.lean": {
+    "checkedAt": "2026-11-29T10:39:22.367Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/Hom.lean": {
+    "checkedAt": "2026-11-29T10:42:04.775Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/Shift.lean": {
+    "checkedAt": "2026-11-29T10:50:23.543Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Resolution/Generator.lean": {
+    "checkedAt": "2026-11-29T10:54:22.902Z",
+    "collisions": [
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Yoneda.lean": {
+    "checkedAt": "2026-11-29T12:46:38.480Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Derived/Bar.lean": {
+    "checkedAt": "2026-11-29T12:46:54.606Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DirectSum.Decomposition.reindex"
+    ]
+  },
+  "DG/Derived/MinimalResolution.lean": {
+    "checkedAt": "2026-11-29T14:05:02.915Z",
+    "collisions": [
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Graded/Opposite.lean": {
+    "checkedAt": "2026-11-29T14:33:47.414Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.GradedOpposite.mulAux"
+    ]
+  },
+  "DG/Graded/RegradingModuleCat.lean": {
+    "checkedAt": "2026-11-29T14:35:37.490Z",
+    "collisions": [
+      "DG.intCast_val_zmodTwo",
+      "DG.lowGrading",
+      "DG.summand",
+      "DG.map_smul_of_homogeneous"
+    ]
+  },
+  "DG/HalfGraded/DiagonalBimoduleHom.lean": {
+    "checkedAt": "2026-11-29T14:43:58.037Z",
+    "collisions": [
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/HalfGraded/DiagonalTransport.lean": {
+    "checkedAt": "2026-11-29T14:47:17.918Z",
+    "collisions": [
+      "DG.exact_directSum_map"
+    ]
+  },
+  "DG/HalfGraded/Field.lean": {
+    "checkedAt": "2026-11-29T15:09:02.713Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.coarseGrading"
+    ]
+  },
+  "DG/Bigraded/InternalShift.lean": {
+    "checkedAt": "2026-11-29T10:33:51.590Z",
+    "collisions": [
+      "DG.InternalShift",
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Bigraded/K0Morita.lean": {
+    "checkedAt": "2026-11-29T10:35:23.939Z",
+    "collisions": [
+      "DG.K0.relations"
+    ]
+  },
+  "DG/Category/Comparison.lean": {
+    "checkedAt": "2026-11-29T10:35:29.070Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/FiniteCell.lean": {
+    "checkedAt": "2026-11-29T10:35:43.856Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/GradedSplitting.lean": {
+    "checkedAt": "2026-11-29T11:17:19.489Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/HomotopyCoproducts.lean": {
+    "checkedAt": "2026-11-29T11:30:51.971Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Induction.lean": {
+    "checkedAt": "2026-11-29T11:42:06.507Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Localization.lean": {
+    "checkedAt": "2026-11-29T11:49:10.944Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/RestrictionIso.lean": {
+    "checkedAt": "2026-11-29T11:50:44.736Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/ShiftedObjects.lean": {
+    "checkedAt": "2026-11-29T11:51:15.802Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Derived/Tensor.lean": {
+    "checkedAt": "2026-11-29T12:01:10.077Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/Cone.lean": {
+    "checkedAt": "2026-11-29T12:09:02.432Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Homotopy/Linear.lean": {
+    "checkedAt": "2026-11-29T12:13:28.136Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Opposite.lean": {
+    "checkedAt": "2026-11-29T12:15:20.945Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.signedCompHomogeneous"
+    ]
+  },
+  "DG/Category/Resolution/Resolution.lean": {
+    "checkedAt": "2026-11-29T12:16:41.877Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/Resolution/SeqColimit.lean": {
+    "checkedAt": "2026-11-29T13:02:07.021Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Category/ShiftedObjects.lean": {
+    "checkedAt": "2026-11-29T13:03:00.576Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.ShiftedHom",
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Category/WeightComparison.lean": {
+    "checkedAt": "2026-11-29T13:20:01.966Z",
+    "collisions": [
+      "DG.isInternal_range_of_bijective",
+      "DG.coe_decompose_range",
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Compact/Basic.lean": {
+    "checkedAt": "2026-11-29T13:26:30.402Z",
+    "collisions": [
+      "DG.exact_directSum_map",
+      "DG.precompDirectSum"
+    ]
+  },
+  "DG/Compact/Brown.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T13:59:13.608Z"
+  },
+  "DG/Derived/ConnectiveResolution.lean": {
+    "checkedAt": "2026-11-29T14:26:22.553Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Derived/PerfectCompact.lean": {
+    "checkedAt": "2026-11-29T14:36:54.880Z",
+    "collisions": [
+      "DG.IsFGProjective",
+      "DG.IsThick"
+    ]
+  },
+  "DG/Derived/PerfectThick.lean": {
+    "checkedAt": "2026-11-29T14:38:02.293Z",
+    "collisions": [
+      "DG.exists_iso_obj_of_retract",
+      "DG.IsFGProjective",
+      "DG.IsPerfectComplex.isLE_of_epi_d"
+    ]
+  },
+  "DG/Derived/Zero.lean": {
+    "checkedAt": "2026-11-29T14:42:31.445Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Examples/SemiFree.lean": {
+    "checkedAt": "2026-11-29T14:42:34.602Z",
+    "collisions": [
+      "DG.freeGrading",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Graded/Basic.lean": {
+    "checkedAt": "2026-11-29T14:43:12.637Z",
+    "collisions": [
+      "DG.summand"
+    ]
+  },
+  "DG/Graded/Commutative.lean": {
+    "checkedAt": "2026-11-29T14:43:25.195Z",
+    "collisions": [
+      "DG.map_mul_of_homogeneous",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/Graded/TensorProduct.lean": {
+    "checkedAt": "2026-11-29T15:50:22.061Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  }
+}
