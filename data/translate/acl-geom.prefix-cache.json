@@ -598,5 +598,167 @@
     "collisions": [
       "GroupConfig.rkMatroid"
     ]
+  },
+  "GroupConfig/Germ/Code.lean": {
+    "checkedAt": "2026-11-28T22:16:00.420Z",
+    "collisions": [
+      "GroupConfig.rkMatroid",
+      "GroupConfig.exists_leading"
+    ]
+  },
+  "GroupConfig/Germ/CompCodes.lean": {
+    "checkedAt": "2026-11-28T22:18:59.784Z",
+    "collisions": [
+      "GroupConfig.rkMatroid"
+    ]
+  },
+  "GroupConfig/Germ/Difference.lean": {
+    "checkedAt": "2026-11-28T22:20:03.502Z",
+    "collisions": [
+      "GroupConfig.rkMatroid"
+    ]
+  },
+  "AclGeom/Correspondence/SelectedBaseChange.lean": {
+    "checkedAt": "2026-11-28T23:20:43.031Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Correspondence/SymmetricHopf.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-28T23:20:44.084Z"
+  },
+  "AclGeom/Correspondence/TensorComponent.lean": {
+    "checkedAt": "2026-11-28T23:20:55.645Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Correspondence/TupleCompositionField.lean": {
+    "checkedAt": "2026-11-28T23:24:40.007Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Correspondence/WeightedSupport.lean": {
+    "checkedAt": "2026-11-28T23:24:44.809Z",
+    "collisions": [
+      "AclGeom.weight_two_one"
+    ]
+  },
+  "AclGeom/Counterexamples/QDescent.lean": {
+    "checkedAt": "2026-11-28T23:24:51.574Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Counterexamples/QSemantic.lean": {
+    "checkedAt": "2026-11-28T23:27:24.130Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Counterexamples/RatioTransitivity.lean": {
+    "checkedAt": "2026-11-28T23:54:40.651Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Counterexamples/TotalNonzeroExistence.lean": {
+    "checkedAt": "2026-11-28T23:56:12.755Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Curves/Canonical.lean": {
+    "checkedAt": "2026-11-28T23:56:27.507Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Curves/DerivationExtension.lean": {
+    "checkedAt": "2026-11-28T23:58:27.821Z",
+    "collisions": [
+      "Derivation.extendOfFormallyEtale"
+    ]
+  },
+  "AclGeom/Curves/FixedPlaceAffine.lean": {
+    "checkedAt": "2026-11-28T23:59:21.334Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Curves/FrobeniusCoefficientCounterexample.lean": {
+    "checkedAt": "2026-11-29T00:00:37.780Z",
+    "collisions": [
+      "Derivation.extendOfFormallyEtale"
+    ]
+  },
+  "AclGeom/Curves/Rational.lean": {
+    "checkedAt": "2026-11-29T00:00:40.070Z",
+    "collisions": [
+      "AclGeom.finrank_adjoin_eq_one_of_eq_top",
+      "AclGeom.racl",
+      "AclGeom.transcendental_sub_algebraMap",
+      "AclGeom.adjoin_sub_algebraMap_eq_top"
+    ]
+  },
+  "AclGeom/Curves/RegularDerivationBaseChange.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T00:04:13.886Z"
+  },
+  "AclGeom/Curves/Residues.lean": {
+    "checkedAt": "2026-11-29T00:04:21.833Z",
+    "collisions": [
+      "AclGeom.valuation_algebraMap_eq_one",
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Functorial/ChoiceIndependence.lean": {
+    "checkedAt": "2026-11-29T00:04:38.980Z",
+    "collisions": [
+      "AclGeom.IsRAC",
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Functorial/Literal.lean": {
+    "checkedAt": "2026-11-29T00:05:06.257Z",
+    "collisions": [
+      "AclGeom.IsRAC",
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Perfection/Induces.lean": {
+    "checkedAt": "2026-11-29T01:54:01.694Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Perfection/Naturality.lean": {
+    "checkedAt": "2026-11-29T01:54:45.284Z",
+    "collisions": [
+      "AclGeom.Perfection",
+      "AclGeom.Perfection.isPRadical_ringEquiv",
+      "AclGeom.CrossBase.Compatible",
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Reconstruct/Scalar.lean": {
+    "checkedAt": "2026-11-29T02:01:19.260Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Transfer/Lift.lean": {
+    "checkedAt": "2026-11-29T02:10:40.982Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
+  },
+  "AclGeom/Transfer/LiftConfig.lean": {
+    "checkedAt": "2026-11-29T02:12:02.047Z",
+    "collisions": [
+      "AclGeom.racl"
+    ]
   }
 }
