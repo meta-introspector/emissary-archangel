@@ -760,5 +760,32 @@
     "collisions": [
       "AclGeom.racl"
     ]
+  },
+  "GroupConfig/PrimeLocus.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T03:58:35.454Z"
+  },
+  "GroupConfig/Rref.lean": {
+    "checkedAt": "2026-11-29T03:58:35.966Z",
+    "collisions": [
+      "GroupConfig.exists_leading",
+      "GroupConfig.IsPivot"
+    ]
+  },
+  "GroupConfig/Codes.lean": {
+    "checkedAt": "2026-11-29T05:18:16.711Z",
+    "collisions": [
+      "GroupConfig.compEmb"
+    ]
+  },
+  "GroupConfig/Germ/FunctionField.lean": {
+    "status": "broken",
+    "checkedAt": "2026-11-29T06:03:53.062Z"
+  },
+  "GroupConfig/Germ/Graph.lean": {
+    "checkedAt": "2026-11-29T06:04:48.055Z",
+    "collisions": [
+      "GroupConfig.rkMatroid"
+    ]
   }
 }
