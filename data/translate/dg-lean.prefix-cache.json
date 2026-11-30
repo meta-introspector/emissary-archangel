@@ -1215,5 +1215,68 @@
     "collisions": [
       "DG.mem_span_singleton_iff_mul_eq"
     ]
+  },
+  "DG/Examples/Koszul.lean": {
+    "checkedAt": "2026-11-30T18:02:16.653Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.DGAddCommGroup"
+    ]
+  },
+  "DG/Graded/Hom.lean": {
+    "checkedAt": "2026-11-30T18:18:38.679Z",
+    "collisions": [
+      "DG.HasDegree",
+      "DG.summand"
+    ]
+  },
+  "DG/Graded/ModuleCat.lean": {
+    "checkedAt": "2026-11-30T18:19:43.080Z",
+    "collisions": [
+      "DG.map_smul_of_homogeneous",
+      "DG.GradedModuleCat"
+    ]
+  },
+  "DG/Graded/RegradingDivisionModuleCat.lean": {
+    "checkedAt": "2026-11-30T18:19:48.110Z",
+    "collisions": [
+      "DG.IsConcentratedInMultiples",
+      "DG.summand",
+      "DG.intCast_val_zmodTwo",
+      "DG.map_smul_of_homogeneous"
+    ]
+  },
+  "DG/HalfGraded/DiagonalCohomology.lean": {
+    "checkedAt": "2026-11-30T18:21:21.845Z",
+    "collisions": [
+      "DG.coarseGrading",
+      "DG.DGAddCommGroup",
+      "DG.koszulSign"
+    ]
+  },
+  "DG/HalfGraded/DiagonalShift.lean": {
+    "checkedAt": "2026-11-30T18:21:39.326Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/HalfGraded/InternalZero.lean": {
+    "checkedAt": "2026-11-30T19:25:46.592Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/HalfGraded/Positive.lean": {
+    "checkedAt": "2026-11-30T19:39:29.487Z",
+    "collisions": [
+      "DG.koszulSign"
+    ]
+  },
+  "DG/HalfGraded/Vanishing.lean": {
+    "checkedAt": "2026-11-30T20:51:50.031Z",
+    "collisions": [
+      "DG.koszulSign",
+      "DG.coarseGrading"
+    ]
   }
 }
