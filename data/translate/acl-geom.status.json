@@ -1,13 +1,13 @@
 {
   "mechanical": {
-    "run": "46328728679",
-    "at": "2026-11-30T05:13:31.526Z",
+    "run": "46358221362",
+    "at": "2026-11-30T09:41:59.704Z",
     "shards": 2,
     "todo": 15,
     "processed": 15,
     "left": 15,
     "limited": false,
-    "stalls": 2,
+    "stalls": 3,
     "outcomes": {
       "gate2-unavailable": 15
     }
