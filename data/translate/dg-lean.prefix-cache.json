@@ -1278,5 +1278,11 @@
       "DG.koszulSign",
       "DG.coarseGrading"
     ]
+  },
+  "DG/K0/Abelian.lean": {
+    "checkedAt": "2026-12-01T01:01:00.253Z",
+    "collisions": [
+      "DG.AbelianK0.relations"
+    ]
   }
 }
