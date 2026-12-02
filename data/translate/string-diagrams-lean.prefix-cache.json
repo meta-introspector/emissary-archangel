@@ -1,0 +1,596 @@
+{
+  "StringDiagrams/Biadjunction/NestedCups.lean": {
+    "checkedAt": "2026-12-02T05:07:04.993Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/Derivation.lean": {
+    "checkedAt": "2026-12-02T05:52:13.794Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Independence.lean": {
+    "checkedAt": "2026-12-02T05:53:31.782Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/MonoidalRep.lean": {
+    "checkedAt": "2026-12-02T06:18:24.790Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.Rep.nOdd",
+      "StringDiagrams.Supercategory.sign"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/QuantumIntegers.lean": {
+    "checkedAt": "2026-12-02T06:58:45.400Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.xz"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Splitting.lean": {
+    "checkedAt": "2026-12-02T06:58:51.253Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.bsum"
+    ]
+  },
+  "StringDiagrams/Examples/TemperleyLieb.lean": {
+    "checkedAt": "2026-12-02T06:58:53.236Z",
+    "collisions": [
+      "StringDiagrams.TemperleyLieb.Gen",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/IndexedInterpretation.lean": {
+    "checkedAt": "2026-12-02T07:36:36.769Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/LayerMap/Op.lean": {
+    "checkedAt": "2026-12-02T07:58:02.685Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Super/Bicategory.lean": {
+    "checkedAt": "2026-12-02T09:22:33.543Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/BoxProductGraded.lean": {
+    "checkedAt": "2026-12-02T09:23:12.992Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/EnvelopeNaturality.lean": {
+    "checkedAt": "2026-12-02T09:47:25.356Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/FunctorCategory.lean": {
+    "checkedAt": "2026-12-02T09:48:21.707Z",
+    "collisions": [
+      "StringDiagrams.Supercategory.SuperNatTrans.zmod2_one_add_one",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/GSVecMonoidal.lean": {
+    "checkedAt": "2026-12-02T09:50:49.797Z",
+    "collisions": [
+      "StringDiagrams.SVec",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Graded.lean": {
+    "checkedAt": "2026-12-02T09:53:52.501Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/GradedTwo.lean": {
+    "checkedAt": "2026-12-02T09:55:24.819Z",
+    "collisions": [
+      "StringDiagrams.UnitIso.swap",
+      "StringDiagrams.UnitIso.halfBraid",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/GradedTwoEnvelope.lean": {
+    "checkedAt": "2026-12-02T10:03:19.961Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Biadjunction/ConjPseudofunctor.lean": {
+    "checkedAt": "2026-12-02T05:07:15.735Z",
+    "collisions": [
+      "StringDiagrams.ConjPseudofunctor.map"
+    ]
+  },
+  "StringDiagrams/Biadjunction/Monoidal.lean": {
+    "checkedAt": "2026-12-02T05:08:23.384Z",
+    "collisions": [
+      "StringDiagrams.MonoidalDuality.SingleObj"
+    ]
+  },
+  "StringDiagrams/Biadjunction/Words.lean": {
+    "checkedAt": "2026-12-02T05:08:29.733Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Chord/NormalForm.lean": {
+    "checkedAt": "2026-12-02T05:08:47.428Z",
+    "collisions": [
+      "StringDiagrams.Chord.getElem_eq_of_getElem?",
+      "StringDiagrams.Chord.tau"
+    ]
+  },
+  "StringDiagrams/Chord/PresentedRegions.lean": {
+    "checkedAt": "2026-12-02T05:09:03.414Z",
+    "collisions": [
+      "StringDiagrams.Signature",
+      "StringDiagrams.Chord.tau"
+    ]
+  },
+  "StringDiagrams/DSL/Basic.lean": {
+    "checkedAt": "2026-12-02T05:10:44.521Z",
+    "collisions": [
+      "StringDiagrams.DSLNames",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/ChordDiagrams.lean": {
+    "checkedAt": "2026-12-02T05:27:13.638Z",
+    "collisions": [
+      "StringDiagrams.Signature",
+      "StringDiagrams.Chord.tau"
+    ]
+  },
+  "StringDiagrams/Examples/LayerMaps.lean": {
+    "checkedAt": "2026-12-02T05:40:12.617Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddBrauer.lean": {
+    "checkedAt": "2026-12-02T06:33:29.815Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Decomposition.lean": {
+    "checkedAt": "2026-12-02T06:34:57.635Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Dyck.lean": {
+    "checkedAt": "2026-12-02T07:06:51.210Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.step",
+      "StringDiagrams.TemperleyLieb.Rep.Word"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/HomSpaces.lean": {
+    "checkedAt": "2026-12-02T08:38:02.481Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.PmEq",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/QPiCompat.lean": {
+    "checkedAt": "2026-12-02T08:38:58.626Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Grading.lean": {
+    "checkedAt": "2026-12-02T08:40:09.701Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/InterchangeLayers.lean": {
+    "checkedAt": "2026-12-02T08:41:35.069Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Positional.lean": {
+    "checkedAt": "2026-12-02T08:42:01.205Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Presentation.lean": {
+    "checkedAt": "2026-12-02T08:42:17.493Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Signature.lean": {
+    "checkedAt": "2026-12-02T08:43:19.811Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Super/DrinfeldCenterPiCounterexample.lean": {
+    "checkedAt": "2026-12-02T09:53:02.912Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/GSBim.lean": {
+    "checkedAt": "2026-12-02T09:54:06.284Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Biadjunction/Conjugate.lean": {
+    "checkedAt": "2026-12-02T05:10:47.818Z",
+    "collisions": [
+      "StringDiagrams.unit_comp_whiskerRight_eq",
+      "StringDiagrams.unit_comp_whiskerLeft_injective",
+      "StringDiagrams.whiskerRight_comp_counit_eq"
+    ]
+  },
+  "StringDiagrams/Biadjunction/TwistedRotation.lean": {
+    "checkedAt": "2026-12-02T05:10:55.591Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Biadjunction/Zigzag.lean": {
+    "checkedAt": "2026-12-02T05:11:15.294Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/BicatHom.lean": {
+    "checkedAt": "2026-12-02T05:14:13.323Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Bicategory.lean": {
+    "checkedAt": "2026-12-02T05:15:11.420Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Chord/Interpretation.lean": {
+    "checkedAt": "2026-12-02T05:17:26.056Z",
+    "collisions": [
+      "StringDiagrams.Chord.tau",
+      "StringDiagrams.Chord.Move.ncross"
+    ]
+  },
+  "StringDiagrams/Chord/Presented.lean": {
+    "checkedAt": "2026-12-02T05:17:42.737Z",
+    "collisions": [
+      "StringDiagrams.Chord.tau",
+      "StringDiagrams.Chord.exists_eq_append_cons_cons",
+      "StringDiagrams.Chord.exists_eq_append",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/EckmannHilton.lean": {
+    "checkedAt": "2026-12-02T05:19:13.369Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/LayerMap/Local.lean": {
+    "checkedAt": "2026-12-02T05:20:04.214Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Linear/MatEnd.lean": {
+    "checkedAt": "2026-12-02T06:30:35.330Z",
+    "collisions": [
+      "StringDiagrams.MatEnd"
+    ]
+  },
+  "StringDiagrams/LocalInterpretation.lean": {
+    "checkedAt": "2026-12-02T06:31:30.113Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Mathlib/CategoryTheory/Linear/End.lean": {
+    "checkedAt": "2026-12-02T06:34:37.882Z",
+    "collisions": [
+      "CategoryTheory.Functor.mapEndAlgHom"
+    ]
+  },
+  "StringDiagrams/Mathlib/CategoryTheory/Linear/Opposite.lean": {
+    "checkedAt": "2026-12-02T06:34:41.105Z",
+    "collisions": [
+      "CategoryTheory.unop_smul",
+      "CategoryTheory.op_smul"
+    ]
+  },
+  "StringDiagrams/Monoidal.lean": {
+    "checkedAt": "2026-12-02T06:34:42.703Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Render/SVG.lean": {
+    "checkedAt": "2026-12-02T06:36:43.956Z",
+    "collisions": [
+      "StringDiagrams.Render.xmlEscapeChar"
+    ]
+  },
+  "StringDiagrams/Super/AssociatedFunctorial.lean": {
+    "checkedAt": "2026-12-02T06:36:51.077Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.PiCategory"
+    ]
+  },
+  "StringDiagrams/Super/BalancedTensor.lean": {
+    "checkedAt": "2026-12-02T06:38:18.336Z",
+    "collisions": [
+      "StringDiagrams.SVec",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/BicategoryOfHcomp.lean": {
+    "checkedAt": "2026-12-02T07:22:18.007Z",
+    "collisions": [
+      "CategoryTheory.Bicategory.ofHcomp"
+    ]
+  },
+  "StringDiagrams/Super/DrinfeldCenter.lean": {
+    "checkedAt": "2026-12-02T07:22:33.664Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/DrinfeldCenterEnvelope.lean": {
+    "checkedAt": "2026-12-02T07:30:45.056Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/EnvelopeAdjunction.lean": {
+    "checkedAt": "2026-12-02T07:31:30.402Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/GSVecBraided.lean": {
+    "checkedAt": "2026-12-02T07:31:56.890Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one"
+    ]
+  },
+  "StringDiagrams/Super/GradedSub.lean": {
+    "checkedAt": "2026-12-02T07:34:11.767Z",
+    "collisions": [
+      "StringDiagrams.iSupIndep_comap_of_injective",
+      "StringDiagrams.iSupIndep_of_eval",
+      "StringDiagrams.iSupIndep_of_projections",
+      "StringDiagrams.isInternal_inf_of_decompose_mem",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/K0.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-02T08:23:51.420Z"
+  },
+  "StringDiagrams/Super/KrullSchmidtLaurentParityExamples.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-02T08:23:59.514Z"
+  },
+  "StringDiagrams/Super/KrullSchmidtParity.lean": {
+    "checkedAt": "2026-12-02T08:36:27.904Z",
+    "collisions": [
+      "StringDiagrams.PiCategory",
+      "StringDiagrams.FiniteDimensionalAlgebra.isUnit_of_mul_eq_one_left"
+    ]
+  },
+  "StringDiagrams/Super/LaurentParityDecomposition.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-02T09:31:02.284Z"
+  },
+  "StringDiagrams/Biadjunction/PivotalExtension.lean": {
+    "checkedAt": "2026-12-02T05:07:55.410Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Biadjunction/Presented.lean": {
+    "checkedAt": "2026-12-02T05:08:47.882Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Chord/Basic.lean": {
+    "checkedAt": "2026-12-02T05:09:07.682Z",
+    "collisions": [
+      "StringDiagrams.Chord.tau"
+    ]
+  },
+  "StringDiagrams/Derivation.lean": {
+    "checkedAt": "2026-12-02T05:09:24.257Z",
+    "collisions": [
+      "StringDiagrams.Signature",
+      "StringDiagrams.Signature.genDom"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Basic.lean": {
+    "checkedAt": "2026-12-02T06:31:38.735Z",
+    "collisions": [
+      "StringDiagrams.Signature",
+      "StringDiagrams.OddTemperleyLieb.Gen"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Basis.lean": {
+    "checkedAt": "2026-12-02T06:32:18.272Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.PmEq",
+      "StringDiagrams.Signature",
+      "StringDiagrams.OddTemperleyLieb.step"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Canonical.lean": {
+    "checkedAt": "2026-12-02T07:05:32.719Z",
+    "collisions": [
+      "StringDiagrams.Signature",
+      "StringDiagrams.OddTemperleyLieb.canon",
+      "StringDiagrams.TemperleyLieb.Rep.Word",
+      "StringDiagrams.OddTemperleyLieb.PmEq"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/KZeroIso.lean": {
+    "checkedAt": "2026-12-02T07:47:42.001Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.xz"
+    ]
+  },
+  "StringDiagrams/Examples/PiEnvelope.lean": {
+    "checkedAt": "2026-12-02T07:48:06.458Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/TemperleyLieb/Representation.lean": {
+    "checkedAt": "2026-12-02T07:48:37.484Z",
+    "collisions": [
+      "StringDiagrams.TemperleyLieb.Rep.Word",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Karoubi/KrullSchmidtDecomposition.lean": {
+    "checkedAt": "2026-12-02T08:11:38.514Z",
+    "collisions": [
+      "StringDiagrams.FiniteDimensionalAlgebra.isUnit_of_mul_eq_one_left"
+    ]
+  },
+  "StringDiagrams/Super/BoxProductMonoidal.lean": {
+    "checkedAt": "2026-12-02T08:12:10.164Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Braided.lean": {
+    "checkedAt": "2026-12-02T10:05:44.292Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/DrinfeldCenterBraiding.lean": {
+    "checkedAt": "2026-12-02T10:06:28.547Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/EvenModificationIso.lean": {
+    "checkedAt": "2026-12-02T10:08:28.445Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Functor.lean": {
+    "checkedAt": "2026-12-02T10:08:30.175Z",
+    "collisions": [
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory.koszulSign",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Biadjunction/PivotalInclusion.lean": {
+    "checkedAt": "2026-12-02T05:47:03.048Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Chord/Matching.lean": {
+    "checkedAt": "2026-12-02T06:17:25.140Z",
+    "collisions": [
+      "StringDiagrams.Chord.tau",
+      "StringDiagrams.Chord.IsMatching"
+    ]
+  },
+  "StringDiagrams/Chord/Realisation.lean": {
+    "checkedAt": "2026-12-02T06:17:46.052Z",
+    "collisions": [
+      "StringDiagrams.Chord.tau"
+    ]
+  },
+  "StringDiagrams/Examples/FreeDots/Representation.lean": {
+    "checkedAt": "2026-12-02T06:18:06.271Z",
+    "collisions": [
+      "StringDiagrams.FreeDots.mulX",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/Grading.lean": {
+    "checkedAt": "2026-12-02T06:19:29.232Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/OddTemperleyLieb/Representation.lean": {
+    "checkedAt": "2026-12-02T06:20:08.717Z",
+    "collisions": [
+      "StringDiagrams.OddTemperleyLieb.Rep.nOdd",
+      "StringDiagrams.TemperleyLieb.Rep.Word",
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/TemperleyLieb/FarCommutativity.lean": {
+    "checkedAt": "2026-12-02T07:08:16.930Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Examples/TemperleyLiebMonoidal.lean": {
+    "checkedAt": "2026-12-02T07:08:35.065Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Generation.lean": {
+    "checkedAt": "2026-12-02T07:09:12.487Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Horizontal.lean": {
+    "checkedAt": "2026-12-02T07:09:34.911Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Interchange.lean": {
+    "checkedAt": "2026-12-02T07:10:12.100Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/LayerMap/Basic.lean": {
+    "checkedAt": "2026-12-02T07:10:33.474Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/LayerMap/Generators.lean": {
+    "checkedAt": "2026-12-02T07:30:24.666Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  }
+}
