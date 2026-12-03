@@ -1306,5 +1306,35 @@
     "collisions": [
       "StringDiagrams.Supercategory"
     ]
+  },
+  "StringDiagrams/Super/Underlying.lean": {
+    "checkedAt": "2026-12-03T07:28:04.164Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Transport.lean": {
+    "checkedAt": "2026-12-03T07:29:02.819Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Super/TwoFunctorPostcompositionComposition.lean": {
+    "checkedAt": "2026-12-03T05:58:45.569Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoSCatInterchange.lean": {
+    "checkedAt": "2026-12-03T06:28:39.350Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoSOpGraded.lean": {
+    "checkedAt": "2026-12-03T06:30:34.609Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
   }
 }
