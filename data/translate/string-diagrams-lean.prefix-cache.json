@@ -1060,5 +1060,251 @@
     "collisions": [
       "StringDiagrams.Supercategory"
     ]
+  },
+  "StringDiagrams/Super/SBim.lean": {
+    "checkedAt": "2026-12-02T23:24:54.061Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SKarMonoidalPi.lean": {
+    "checkedAt": "2026-12-02T23:28:49.842Z",
+    "collisions": [
+      "StringDiagrams.Mat_.permMat"
+    ]
+  },
+  "StringDiagrams/Super/SVec.lean": {
+    "checkedAt": "2026-12-02T23:28:50.267Z",
+    "collisions": [
+      "StringDiagrams.SVec",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Supercategory.sign"
+    ]
+  },
+  "StringDiagrams/Super/ShiftRigidity.lean": {
+    "checkedAt": "2026-12-02T23:31:59.988Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Superalgebra.lean": {
+    "checkedAt": "2026-12-02T23:32:06.412Z",
+    "collisions": [
+      "StringDiagrams.SuperalgebraCat",
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.SVec"
+    ]
+  },
+  "StringDiagrams/Super/TwoEnvelopeUniversal.lean": {
+    "checkedAt": "2026-12-02T23:32:35.401Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/UnitQPiEnvelopeMonoidal.lean": {
+    "checkedAt": "2026-12-02T23:38:21.162Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Syntax.lean": {
+    "checkedAt": "2026-12-02T23:40:41.951Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Whisker.lean": {
+    "checkedAt": "2026-12-02T23:40:57.907Z",
+    "collisions": [
+      "StringDiagrams.Signature"
+    ]
+  },
+  "StringDiagrams/Super/PiSOpBridge.lean": {
+    "checkedAt": "2026-12-03T00:09:11.314Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SKarSuperalgebra.lean": {
+    "checkedAt": "2026-12-03T00:13:59.010Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SKarUnitMonoidal.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-03T00:29:14.751Z"
+  },
+  "StringDiagrams/Super/SVecQuotient.lean": {
+    "checkedAt": "2026-12-03T00:29:21.875Z",
+    "collisions": [
+      "StringDiagrams.SVec",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Semisimple.lean": {
+    "checkedAt": "2026-12-03T00:30:42.537Z",
+    "collisions": [
+      "StringDiagrams.IsVNRegular",
+      "StringDiagrams.OddTemperleyLieb.bsum"
+    ]
+  },
+  "StringDiagrams/Super/Supernatural.lean": {
+    "checkedAt": "2026-12-03T00:30:55.650Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoEnvelopeEquivalence.lean": {
+    "checkedAt": "2026-12-03T00:31:48.943Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoFunctorStrict.lean": {
+    "checkedAt": "2026-12-03T00:32:04.405Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoSuperequivalenceWhitehead.lean": {
+    "checkedAt": "2026-12-03T00:33:58.181Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.ConjPseudofunctor.map"
+    ]
+  },
+  "StringDiagrams/Super/UnitEnvelope.lean": {
+    "checkedAt": "2026-12-03T01:07:53.157Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Envelope"
+    ]
+  },
+  "StringDiagrams/Super/UnitQPiEnvelope.lean": {
+    "checkedAt": "2026-12-03T02:13:53.633Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Envelope"
+    ]
+  },
+  "StringDiagrams/Super/TwoEnvelopeFunctor.lean": {
+    "checkedAt": "2026-12-03T00:45:37.141Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoFunctor.lean": {
+    "checkedAt": "2026-12-03T00:49:05.335Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoFunctorPostcomposition.lean": {
+    "checkedAt": "2026-12-03T00:52:41.067Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoNatTransRebase.lean": {
+    "checkedAt": "2026-12-03T00:58:49.757Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoStrictification.lean": {
+    "checkedAt": "2026-12-03T01:53:59.017Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SuperOpposite.lean": {
+    "checkedAt": "2026-12-02T23:16:31.853Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoEnvelope.lean": {
+    "checkedAt": "2026-12-02T23:20:23.762Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.TwoEnvelope"
+    ]
+  },
+  "StringDiagrams/Super/TwoSOpHorizontal.lean": {
+    "checkedAt": "2026-12-02T23:25:57.150Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/TwoSuperequivalenceComp.lean": {
+    "checkedAt": "2026-12-02T23:26:10.965Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/Pi.lean": {
+    "checkedAt": "2026-12-02T22:09:37.881Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/PiCategory.lean": {
+    "checkedAt": "2026-12-02T22:10:27.970Z",
+    "collisions": [
+      "StringDiagrams.PiCategory"
+    ]
+  },
+  "StringDiagrams/Super/PiSOpCorrection.lean": {
+    "checkedAt": "2026-12-02T22:10:33.443Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one"
+    ]
+  },
+  "StringDiagrams/Super/PiSOpHorizontal.lean": {
+    "checkedAt": "2026-12-02T22:10:52.512Z",
+    "collisions": [
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Supercategory.sign"
+    ]
+  },
+  "StringDiagrams/Super/PiSOpInverseData.lean": {
+    "checkedAt": "2026-12-02T22:11:11.285Z",
+    "collisions": [
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/PiSOpTwoData.lean": {
+    "checkedAt": "2026-12-02T22:12:15.444Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SCat.lean": {
+    "checkedAt": "2026-12-02T23:42:51.197Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
+  },
+  "StringDiagrams/Super/SKarUnit.lean": {
+    "checkedAt": "2026-12-02T23:53:15.972Z",
+    "collisions": [
+      "StringDiagrams.Supercategory",
+      "StringDiagrams.Underlying",
+      "StringDiagrams.Supercategory.parity_eq_zero_or_one",
+      "StringDiagrams.PiCategory"
+    ]
+  },
+  "StringDiagrams/Super/Strictification.lean": {
+    "checkedAt": "2026-12-03T00:49:12.288Z",
+    "collisions": [
+      "StringDiagrams.Supercategory"
+    ]
   }
 }
