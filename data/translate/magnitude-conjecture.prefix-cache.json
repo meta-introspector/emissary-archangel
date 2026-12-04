@@ -223,5 +223,69 @@
   "MagnitudeConjecture/Algebra/RightModulePrimitiveIdempotent.lean": {
     "status": "broken",
     "checkedAt": "2026-12-04T06:41:55.384Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStandardFormUniversalNormalization.lean": {
+    "checkedAt": "2026-12-04T10:07:28.190Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringDetectorSubspace.lean": {
+    "checkedAt": "2026-12-04T12:50:25.382Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringEndomorphismDiagonal.lean": {
+    "checkedAt": "2026-12-04T12:52:49.076Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStandardFormMesh.lean": {
+    "checkedAt": "2026-12-04T11:06:53.197Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleTauAssembly.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T11:55:51.542Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleLeftAlmostSplit.lean": {
+    "checkedAt": "2026-12-04T09:36:23.829Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.FiniteIndecomposableDecomposition"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStandardMesh.lean": {
+    "checkedAt": "2026-12-04T09:11:03.095Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.FiniteIndecomposableDecomposition"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/SocleModule.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T10:48:27.076Z"
+  },
+  "MagnitudeConjecture/Algebra/StringExtensionArm.lean": {
+    "checkedAt": "2026-12-04T12:10:45.271Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleProjectiveBoundary.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T11:22:58.557Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleProjectiveCover.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T08:25:04.474Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleProjectivePresentationExt.lean": {
+    "checkedAt": "2026-12-04T08:40:49.421Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category"
+    ]
   }
 }
