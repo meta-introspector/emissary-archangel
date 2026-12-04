@@ -199,5 +199,15 @@
     "collisions": [
       "MagnitudeConjecture.RightModule.Category"
     ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleIrreducibleProjectiveQuotient.lean": {
+    "checkedAt": "2026-12-03T21:29:34.176Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.indecomposable_iff_of_iso"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleAlmostSplitSocle.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-03T20:28:22.727Z"
   }
 }
