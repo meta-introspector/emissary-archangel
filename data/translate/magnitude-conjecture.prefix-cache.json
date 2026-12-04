@@ -287,5 +287,175 @@
     "collisions": [
       "MagnitudeConjecture.RightModule.Category"
     ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentFactorization.lean": {
+    "checkedAt": "2026-12-04T14:02:55.703Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentRadicalCandidate.lean": {
+    "checkedAt": "2026-12-04T14:49:39.388Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringHookCohook.lean": {
+    "checkedAt": "2026-12-04T14:50:56.340Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitDuality.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T17:15:19.725Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitExtVanishing.lean": {
+    "checkedAt": "2026-12-04T17:15:24.254Z",
+    "collisions": [
+      "MagnitudeConjecture.ExtOneRealization.PushoutExtension.projection"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitLocalFunctor.lean": {
+    "checkedAt": "2026-12-04T17:31:38.242Z",
+    "collisions": [
+      "MagnitudeConjecture.IsLocallyRightObjectClosedAt"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitPullback.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T17:47:57.751Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/CategoricalIrreducibleSpace.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T17:47:59.593Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/CompCongr.lean": {
+    "checkedAt": "2026-12-04T17:47:59.870Z",
+    "collisions": [
+      "MagnitudeConjecture.precomp_congr"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/EndomorphismDrop.lean": {
+    "checkedAt": "2026-12-04T17:48:00.500Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearMap.finrank_le_add_of_exact",
+      "MagnitudeConjecture.LinearMap.finrank_lt_add_of_exact_of_not_surjective",
+      "MagnitudeConjecture.LinearMap.finrank_eq_add_of_exact_of_injective_of_surjective",
+      "MagnitudeConjecture.CategoryTheory.biproductIsoPairComplement"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteMeshEndLocal.lean": {
+    "checkedAt": "2026-12-04T17:48:07.922Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringDetectorCoordinateTrace.lean": {
+    "checkedAt": "2026-12-04T14:27:19.403Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringDetectorTrajectory.lean": {
+    "checkedAt": "2026-12-04T14:40:59.271Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentMap.lean": {
+    "checkedAt": "2026-12-04T16:29:44.477Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentProductDiagonal.lean": {
+    "checkedAt": "2026-12-04T16:34:38.349Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentSpanning.lean": {
+    "checkedAt": "2026-12-04T16:41:30.316Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentComposition.lean": {
+    "checkedAt": "2026-12-04T14:11:18.538Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringPeakWedge.lean": {
+    "checkedAt": "2026-12-04T16:28:06.745Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringPureEndpoint.lean": {
+    "checkedAt": "2026-12-04T16:52:24.664Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringRepresentation.lean": {
+    "checkedAt": "2026-12-04T17:13:40.500Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/UniserialModule.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T18:15:22.151Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AdditiveAuslanderEquivalence.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T18:31:38.971Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AdmissibleModuleCategory.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T18:31:41.855Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AlgebraicallyClosedOccurrenceBasis.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T18:31:42.557Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AlgebraicallyClosedResidue.lean": {
+    "checkedAt": "2026-12-04T18:31:43.722Z",
+    "collisions": [
+      "MagnitudeConjecture.LocalAlgebraResidue.IsResidueScalar"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitMultiplicity.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T18:31:55.407Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleRepresentationFiniteSquareFree.lean": {
+    "checkedAt": "2026-12-04T13:28:12.946Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleSimpleTop.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T14:34:03.955Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStableHom.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T14:37:11.860Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStableRepresentableInitialization.lean": {
+    "checkedAt": "2026-12-04T14:40:36.531Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category",
+      "MagnitudeConjecture.CategoryTheory.FiniteIndecomposableDecomposition"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleStableRepresentableSuccessor.lean": {
+    "checkedAt": "2026-12-04T15:36:37.582Z",
+    "collisions": [
+      "MagnitudeConjecture.RightModule.Category"
+    ]
   }
 }
