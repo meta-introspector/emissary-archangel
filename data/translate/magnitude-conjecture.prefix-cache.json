@@ -209,5 +209,19 @@
   "MagnitudeConjecture/Algebra/RightModuleAlmostSplitSocle.lean": {
     "status": "broken",
     "checkedAt": "2026-12-03T20:28:22.727Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModuleRightTau.lean": {
+    "checkedAt": "2026-12-04T07:07:28.937Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.FiniteIndecomposableDecomposition"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/RightModuleInjectiveSocle.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T02:26:05.750Z"
+  },
+  "MagnitudeConjecture/Algebra/RightModulePrimitiveIdempotent.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-04T06:41:55.384Z"
   }
 }
