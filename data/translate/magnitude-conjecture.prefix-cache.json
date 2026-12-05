@@ -1425,5 +1425,213 @@
     "collisions": [
       "MagnitudeConjecture.LinearPathCategory.QuiverRep"
     ]
+  },
+  "MagnitudeConjecture/Algebra/StringEndpointDeterminism.lean": {
+    "checkedAt": "2026-12-05T14:31:33.530Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentBoundaryContinuation.lean": {
+    "checkedAt": "2026-12-05T14:33:00.435Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Algebra/StringGraphComponentEndomorphism.lean": {
+    "checkedAt": "2026-12-05T14:36:43.770Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/LinearAlgebra/FiniteFiltration.lean": {
+    "checkedAt": "2026-12-05T13:59:17.549Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearAlgebra.FiniteFiltration.restrictionMap"
+    ]
+  },
+  "MagnitudeConjecture/LinearAlgebra/PairSubquotient.lean": {
+    "checkedAt": "2026-12-05T13:59:18.922Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearAlgebra.PairSubquotient.quotientEquivOfEq"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteRepresentableProjectiveBoundary.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T11:15:11.600Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteTauHeightIrreducible.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T11:33:47.694Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteTauMatrix.lean": {
+    "checkedAt": "2026-12-05T12:23:42.844Z",
+    "collisions": [
+      "MagnitudeConjecture.ARCount.matrixTotal",
+      "MagnitudeConjecture.CategoryTheory.homBiproductLinearEquiv"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedAlmostSplitTransfer.lean": {
+    "checkedAt": "2026-12-05T12:40:05.101Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedCategory.HomGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedMatrixBicone.lean": {
+    "checkedAt": "2026-12-05T12:46:44.258Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedCategory.HomGrading.matrixBicone",
+      "MagnitudeConjecture.GradedCategory.HomGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/IncomingDecompositionIdeal.lean": {
+    "checkedAt": "2026-12-05T13:07:11.176Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.FiniteIndecomposableDecomposition"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/IrreducibleLocalFunctor.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T13:07:20.833Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/IrreducibleSpaceAllMaps.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T13:07:32.460Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/KupischCyclicity.lean": {
+    "checkedAt": "2026-12-05T13:07:38.930Z",
+    "collisions": [
+      "MagnitudeConjecture.IsHomSubbimodule"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/LinearCoveringPullback.lean": {
+    "checkedAt": "2026-12-05T13:43:55.963Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearCovering.bijective_of_surjective_quotient_square"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/MeshCovering.lean": {
+    "checkedAt": "2026-12-05T14:57:43.849Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/MeshCoveringHom.lean": {
+    "checkedAt": "2026-12-05T15:00:26.699Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep",
+      "MagnitudeConjecture.LinearCovering.bijective_of_surjective_quotient_square"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitCokernel.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T10:21:00.962Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitComparison.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T10:53:43.536Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/AlmostSplitSummandIrreducible.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T10:53:48.191Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/BinaryBiproductExactReflection.lean": {
+    "checkedAt": "2026-12-05T10:53:48.522Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.binaryBiproductShortComplex"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteBoundedDecomposition.lean": {
+    "checkedAt": "2026-12-05T12:32:01.125Z",
+    "collisions": [
+      "MagnitudeConjecture.FiniteKernel.DecompositionCode"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteIndecomposableDecompositionUniqueness.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T12:32:21.085Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteOrbitPushdown.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T13:07:49.409Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteTauIrreducible.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T13:25:20.676Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteTauOccurrences.lean": {
+    "checkedAt": "2026-12-05T13:25:27.469Z",
+    "collisions": [
+      "MagnitudeConjecture.CoveringAction.groupOrbitQuotientMap",
+      "MagnitudeConjecture.ARCount.vertexCount"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/FiniteTauTranslationMultiplicity.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T13:25:51.069Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedDegreeCategory.lean": {
+    "checkedAt": "2026-12-05T13:25:52.571Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedCategory.HomGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedHomComponents.lean": {
+    "checkedAt": "2026-12-05T13:25:54.726Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedCategory.HomGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedIntervalIdempotentAction.lean": {
+    "checkedAt": "2026-12-05T13:37:34.212Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedModuleClassification.lean": {
+    "checkedAt": "2026-12-05T13:58:40.347Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedModuleLocalEnd.lean": {
+    "checkedAt": "2026-12-05T13:59:00.153Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedCategory.HomGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/GradedModuleUnderlyingIndecomposable.lean": {
+    "checkedAt": "2026-12-05T13:59:19.753Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/HomIdealComap.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T15:12:00.258Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/HomMeshInverse.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T15:12:01.208Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/HomSubbimodule.lean": {
+    "checkedAt": "2026-12-05T15:12:01.575Z",
+    "collisions": [
+      "MagnitudeConjecture.IsHomSubbimodule"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/IndecomposableFamilyEquivalence.lean": {
+    "checkedAt": "2026-12-05T15:12:04.705Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.indecomposable_iff_of_iso"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/IrreducibleBinaryBiproduct.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T15:12:07.565Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/IrreducibleIncomingSum.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T15:12:09.487Z"
   }
 }
