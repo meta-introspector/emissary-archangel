@@ -1340,5 +1340,203 @@
   "QuotientSubmoduleEquidistribution/RepresentationTheory/StableQuotients.lean": {
     "status": "broken",
     "checkedAt": "2026-12-05T19:14:39.189Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/BlockDecomposition.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T22:30:03.298Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/CoordinateStandardKernelFiltration.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T23:07:45.496Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/CyclicRightIdeal.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T23:07:48.032Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/FactorLadderHook.lean": {
+    "checkedAt": "2026-12-05T23:07:49.438Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.FactorLadder.IntVector"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/FiniteLengthDecomposition.lean": {
+    "checkedAt": "2026-12-05T23:27:13.020Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.IsIndecomposableModule"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/GabrielArrowBridge.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T23:27:25.749Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/InjectivePresentationExt.lean": {
+    "checkedAt": "2026-12-05T23:44:20.612Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.InjectivePresentationExt.connectingLinear"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LengthThreeUniserial.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T00:00:37.980Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB0AlgebraModel.lean": {
+    "checkedAt": "2026-12-06T00:00:38.828Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.VertexAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB0Modules.lean": {
+    "checkedAt": "2026-12-06T00:00:59.849Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.VertexAlgebra",
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.ModuleLayer.vertexAction"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1Classification.lean": {
+    "checkedAt": "2026-12-06T00:01:57.196Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.ModuleLayer.loopLinear"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB0QuiverHomRow.lean": {
+    "checkedAt": "2026-12-05T23:05:36.312Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.QuiverRep"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1ModuleExtraction.lean": {
+    "checkedAt": "2026-12-05T23:05:40.800Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1Modules.lean": {
+    "checkedAt": "2026-12-05T23:06:38.016Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.ModuleLayer.loopLinear",
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1SevenBlockExpansion.lean": {
+    "checkedAt": "2026-12-05T23:07:02.992Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.ModuleLayer.loopLinear",
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.ModuleLayer.SevenBlockExpansion.MultiplicitySpaces",
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1SevenObjectAdapter.lean": {
+    "checkedAt": "2026-12-05T23:08:08.443Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/OneSimpleBasicizationInterface.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T00:03:47.532Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/PeirceRadicalNormalForm.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T00:16:01.875Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/PiRingModuleEquivalence.lean": {
+    "checkedAt": "2026-12-06T00:16:13.446Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.PiRingModule.Family",
+      "QuotientSubmoduleEquidistribution.PiRingModule.ScalarCarrier"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/ProjectiveInjectiveMiddle.lean": {
+    "checkedAt": "2026-12-06T00:16:32.459Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.ProjectiveInjectiveMiddle.Data"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedQuiver.lean": {
+    "checkedAt": "2026-12-06T02:09:42.768Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.Quiver.IsAcyclic",
+      "QuotientSubmoduleEquidistribution.SeparatedQuiver.Vertex"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedTriangularTrace.lean": {
+    "checkedAt": "2026-12-06T02:10:12.787Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtSeparatedData.SeparatedData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SingleCrossRadicalNormalForm.lean": {
+    "checkedAt": "2026-12-06T02:10:30.436Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.QuotientSurvival.J"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedBimoduleGraph.lean": {
+    "checkedAt": "2026-12-05T23:55:07.780Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.PiRingModule.Family"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SplitBasicSquareZeroExtension.lean": {
+    "checkedAt": "2026-12-05T23:55:11.786Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.SplitBasicCoordinateSystem.QuotientCoordinateData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SurjectiveQuotientRepresentationInfinite.lean": {
+    "checkedAt": "2026-12-06T00:08:58.678Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.IsIndecomposableModule"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtSeparatedFunctor.lean": {
+    "checkedAt": "2026-12-06T00:09:02.913Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtRadical.augmentation",
+      "QuotientSubmoduleEquidistribution.ModuleRadicalLayerComparison.radicalMap"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtSeparatedIndecomposable.lean": {
+    "checkedAt": "2026-12-06T00:09:13.204Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.IsIndecomposableModule",
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtSeparatedData.SeparatedData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TwoTargetSourceRank.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T02:15:54.276Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TwoVertexPeirceConnectedness.lean": {
+    "checkedAt": "2026-12-06T02:15:54.583Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TwoVertexPeirceConnectedness.peirce_corner_mem_pow_succ"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1SubmoduleBounds.lean": {
+    "checkedAt": "2026-12-06T01:27:37.107Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/MoritaBasicizationInterface.lean": {
+    "checkedAt": "2026-12-06T02:47:40.479Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.SplitBasicQuotient.IsSplitBasicQuotient"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TsukamotoLeftRejectiveBridge.lean": {
+    "checkedAt": "2026-12-05T22:19:56.589Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.CategoricalRejective.RightRejectiveData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/StandardQHSemantics.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T23:01:27.605Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/StrongHeredity.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-05T23:01:29.375Z"
   }
 }
