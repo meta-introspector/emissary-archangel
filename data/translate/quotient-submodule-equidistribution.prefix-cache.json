@@ -1666,5 +1666,17 @@
   "QuotientSubmoduleEquidistribution/RepresentationTheory/Trace.lean": {
     "status": "broken",
     "checkedAt": "2026-12-06T08:47:54.519Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TsukamotoRejectiveBridge.lean": {
+    "checkedAt": "2026-12-06T16:10:28.077Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.CategoricalRejective.RightRejectiveData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TwoSimpleCoreThreeBasicization.lean": {
+    "checkedAt": "2026-12-06T16:10:56.283Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.BasicnessWrapper.IsBasicAlgebra"
+    ]
   }
 }
