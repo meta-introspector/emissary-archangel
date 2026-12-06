@@ -1,17 +1,17 @@
 {
   "mechanical": {
-    "run": "47650606072",
-    "at": "2026-12-06T18:17:36.487Z",
+    "run": "47684469186",
+    "at": "2026-12-06T23:44:26.886Z",
     "shards": 6,
-    "todo": 169,
-    "processed": 109,
-    "left": 135,
+    "todo": 135,
+    "processed": 135,
+    "left": 72,
     "limited": false,
     "stalls": 0,
     "outcomes": {
-      "gate2-unavailable": 75,
-      "deferred-agent": 32,
-      "untranslatable": 2
+      "gate2-unavailable": 72,
+      "deferred-agent": 24,
+      "untranslatable": 39
     }
   }
 }

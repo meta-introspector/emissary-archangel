@@ -2109,5 +2109,72 @@
     "collisions": [
       "MagnitudeConjecture.CoveringHom.ShiftHom"
     ]
+  },
+  "MagnitudeConjecture/CategoryTheory/TranslationQuiverUniversalGrading.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T23:32:00.298Z"
+  },
+  "MagnitudeConjecture/Combinatorics/AntichainUpperCube.lean": {
+    "checkedAt": "2026-12-06T23:32:00.761Z",
+    "collisions": [
+      "MagnitudeConjecture.AntichainUpperCube.base"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/CommonFiberSum.lean": {
+    "checkedAt": "2026-12-06T23:32:02.580Z",
+    "collisions": [
+      "MagnitudeConjecture.commonFiberEquiv"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/GradedTreeExcess.lean": {
+    "checkedAt": "2026-12-06T23:32:02.867Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedTreeExcess.vertexTotal"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/HeightBoundaryPointCount.lean": {
+    "checkedAt": "2026-12-06T23:42:27.154Z",
+    "collisions": [
+      "MagnitudeConjecture.HeightArrowCount.boundary_sums",
+      "MagnitudeConjecture.HeightArrowCount.boundary_card_eq"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceBoundaryDiagram.lean": {
+    "checkedAt": "2026-12-06T23:43:41.465Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.boundaryLE",
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceUpperSetHeight.lean": {
+    "checkedAt": "2026-12-06T23:44:01.917Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Graded/IntervalCornerCoefficients.lean": {
+    "checkedAt": "2026-12-06T23:44:02.353Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading",
+      "MagnitudeConjecture.Graded.intervalCorner"
+    ]
+  },
+  "MagnitudeConjecture/LinearAlgebra/FiniteProportionalClasses.lean": {
+    "checkedAt": "2026-12-06T23:44:05.549Z",
+    "collisions": [
+      "MagnitudeConjecture.FiniteKernel.finrank_le_one_of_finite_proportional_classes"
+    ]
+  },
+  "MagnitudeConjecture/LinearAlgebra/ScalarCornerGeneratedCoordinate.lean": {
+    "checkedAt": "2026-12-06T23:44:05.863Z",
+    "collisions": [
+      "MagnitudeConjecture.ScalarCorner.smul_mem_of_mem_span"
+    ]
+  },
+  "MagnitudeConjecture/LinearAlgebra/SubmodulePiSum.lean": {
+    "checkedAt": "2026-12-06T23:44:06.482Z",
+    "collisions": [
+      "Submodule.sum_coe_single"
+    ]
   }
 }
