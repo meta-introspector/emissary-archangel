@@ -2091,5 +2091,23 @@
     "collisions": [
       "MagnitudeConjecture.Graded.VectorGrading"
     ]
+  },
+  "MagnitudeConjecture/CategoryTheory/ProjectiveCover.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T17:34:15.217Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/ProjectivePresentationExt.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T17:50:32.351Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/RepresentablePresentation.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T18:07:09.458Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/ShiftOrbitObjectIso.lean": {
+    "checkedAt": "2026-12-06T18:07:17.254Z",
+    "collisions": [
+      "MagnitudeConjecture.CoveringHom.ShiftHom"
+    ]
   }
 }
