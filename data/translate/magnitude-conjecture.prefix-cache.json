@@ -1956,5 +1956,140 @@
     "collisions": [
       "MagnitudeConjecture.CartanCoordinate.quadraticForm"
     ]
+  },
+  "MagnitudeConjecture/CategoryTheory/LinearPathCategory.lean": {
+    "checkedAt": "2026-12-06T11:37:49.924Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/Magnitude.lean": {
+    "checkedAt": "2026-12-06T11:38:06.680Z",
+    "collisions": [
+      "MagnitudeConjecture.ARCount.matrixTotal",
+      "MagnitudeConjecture.ARCount.vertexCount"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/MeshPairedRelation.lean": {
+    "checkedAt": "2026-12-06T11:41:35.953Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/MeshSimpleTranslation.lean": {
+    "checkedAt": "2026-12-06T11:42:11.379Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/OrbitPushdownDegree.lean": {
+    "checkedAt": "2026-12-06T12:04:38.200Z",
+    "collisions": [
+      "MagnitudeConjecture.CoveringHom.ShiftHom"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/OrbitPushdownShift.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T12:25:32.804Z"
+  },
+  "MagnitudeConjecture/CategoryTheory/OrthogonalMatrixBlocks.lean": {
+    "checkedAt": "2026-12-06T12:33:03.587Z",
+    "collisions": [
+      "MagnitudeConjecture.CategoryTheory.blockMatrixTuple"
+    ]
+  },
+  "MagnitudeConjecture/CategoryTheory/PathDegreeFactorization.lean": {
+    "checkedAt": "2026-12-06T12:33:23.342Z",
+    "collisions": [
+      "MagnitudeConjecture.LinearPathCategory.QuiverRep"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/FiniteSupportWindow.lean": {
+    "checkedAt": "2026-12-06T11:30:24.583Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedInterval.SupportWindow",
+      "MagnitudeConjecture.GradedInterval.allowedShifts"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/GradedIntervalSurplus.lean": {
+    "checkedAt": "2026-12-06T11:30:25.311Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedInterval.surplus_error_bound",
+      "MagnitudeConjecture.GradedInterval.slope_nonpositive_of_eventually_bounded"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/MeshMatrix.lean": {
+    "checkedAt": "2026-12-06T11:30:27.021Z",
+    "collisions": [
+      "MagnitudeConjecture.ARCount.matrixTotal",
+      "MagnitudeConjecture.ARCount.vertexCount"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/OrbitQuotientLocalDensity.lean": {
+    "checkedAt": "2026-12-06T11:30:31.423Z",
+    "collisions": [
+      "MagnitudeConjecture.CoveringAction.groupOrbitQuotientMap",
+      "MagnitudeConjecture.CoveringAction.orbitInvariantDescend",
+      "MagnitudeConjecture.ARCount.vertexCount"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceAdaptedBasis.lean": {
+    "checkedAt": "2026-12-06T11:31:04.946Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.AdaptedBasis.AdaptsSubmodule",
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceLineSupport.lean": {
+    "checkedAt": "2026-12-06T11:31:15.429Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceSelectableAntichain.lean": {
+    "checkedAt": "2026-12-06T11:31:19.244Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/PosetSpaceSelectableSupport.lean": {
+    "checkedAt": "2026-12-06T11:31:29.986Z",
+    "collisions": [
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Combinatorics/TranslationSliceCount.lean": {
+    "checkedAt": "2026-12-06T11:31:35.602Z",
+    "collisions": [
+      "MagnitudeConjecture.GradedTreeExcess.sliceEdgeCount_of_translationRecurrence",
+      "MagnitudeConjecture.GradedTreeExcess.vertexTotal",
+      "MagnitudeConjecture.ARCount.matrixTotal",
+      "MagnitudeConjecture.PosetSpace.Obj"
+    ]
+  },
+  "MagnitudeConjecture/Graded/CoordinateGrading.lean": {
+    "checkedAt": "2026-12-06T11:31:57.841Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading.coordinateComponent"
+    ]
+  },
+  "MagnitudeConjecture/Graded/IdempotentProjective.lean": {
+    "checkedAt": "2026-12-06T11:31:59.360Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.principalProjective",
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
+  },
+  "MagnitudeConjecture/Graded/ModuleHomGrading.lean": {
+    "checkedAt": "2026-12-06T11:32:07.699Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
+  },
+  "MagnitudeConjecture/Graded/RegularModule.lean": {
+    "checkedAt": "2026-12-06T11:32:10.927Z",
+    "collisions": [
+      "MagnitudeConjecture.Graded.VectorGrading"
+    ]
   }
 }
