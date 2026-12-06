@@ -1538,5 +1538,133 @@
   "QuotientSubmoduleEquidistribution/RepresentationTheory/StrongHeredity.lean": {
     "status": "broken",
     "checkedAt": "2026-12-05T23:01:29.375Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1NamedModuleProperties.lean": {
+    "checkedAt": "2026-12-06T03:56:01.821Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.LoopAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/LollipopB1TargetNormalForm.lean": {
+    "checkedAt": "2026-12-06T04:48:54.144Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LollipopConcrete.B1.ModuleLayer.loopLinear"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SingleCrossTriangularEquivalence.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T05:44:44.777Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SquareZeroMoritaBasicization.lean": {
+    "checkedAt": "2026-12-06T05:44:49.730Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.SplitBasicCoordinateSystem.QuotientCoordinateData",
+      "QuotientSubmoduleEquidistribution.BasicnessWrapper.IsBasicAlgebra"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtOpposite.lean": {
+    "checkedAt": "2026-12-06T06:08:02.242Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtOpposite.ReversedBimodule"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtSeparatedCorrespondence.lean": {
+    "checkedAt": "2026-12-06T06:08:20.583Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtRadical.augmentation"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtSeparatedData.lean": {
+    "checkedAt": "2026-12-06T06:08:30.322Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtSeparatedData.SeparatedData",
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtRadical.augmentation"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TrivSqZeroExtSeparatedSimple.lean": {
+    "checkedAt": "2026-12-06T06:08:42.543Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtRadical.augmentation"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/TsukamotoRadicalSandwichConverse.lean": {
+    "checkedAt": "2026-12-06T07:18:46.215Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.CategoricalRadical.IsRadicalMorphism"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/NoParallelExtOne.lean": {
+    "checkedAt": "2026-12-06T07:57:07.616Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.IsIndecomposableModule"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/NormalizedFourVertexLadderRealization.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T08:04:16.462Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/OneLoopIdealClassification.lean": {
+    "checkedAt": "2026-12-06T08:04:19.278Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.LocalNakayamaBranch.polynomialIdeal_eq_span_X_pow_of_mem",
+      "QuotientSubmoduleEquidistribution.Foundation.Quiver.OneLoop"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/PiRingModule.lean": {
+    "checkedAt": "2026-12-06T08:04:26.664Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.PiRingModule.Family"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/PointwiseFaithfulDescent.lean": {
+    "checkedAt": "2026-12-06T08:20:47.031Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.BottomLevels.BottomThreeShape.OutFiber"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/QuotientIdealProjective.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T08:20:50.211Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedQuiverArrowBimodule.lean": {
+    "checkedAt": "2026-12-06T08:38:59.358Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.SeparatedQuiverArrowBimodule.ArrowBimodule",
+      "QuotientSubmoduleEquidistribution.PiRingModule.Family",
+      "QuotientSubmoduleEquidistribution.SeparatedQuiver.RepresentationData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedQuiverArrowExtraction.lean": {
+    "checkedAt": "2026-12-06T08:39:25.106Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.PiRingModule.Family"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SeparatedTriangularIndecomposable.lean": {
+    "checkedAt": "2026-12-06T08:39:46.865Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.Foundation.IsIndecomposableModule",
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtRadical.augmentation",
+      "QuotientSubmoduleEquidistribution.TrivSqZeroExtSeparatedData.SeparatedData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SimpleLevels.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T08:40:20.700Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/SplitBasicQuotient.lean": {
+    "checkedAt": "2026-12-06T08:47:45.253Z",
+    "collisions": [
+      "QuotientSubmoduleEquidistribution.SplitBasicQuotient.IsSplitBasicQuotient",
+      "QuotientSubmoduleEquidistribution.SplitBasicCoordinateSystem.QuotientCoordinateData"
+    ]
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/StableEndResidue.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T08:47:52.464Z"
+  },
+  "QuotientSubmoduleEquidistribution/RepresentationTheory/Trace.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-06T08:47:54.519Z"
   }
 }
