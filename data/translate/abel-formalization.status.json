@@ -1,0 +1,13 @@
+{
+  "mechanical": {
+    "run": "47912214118",
+    "at": "2026-12-07T20:41:05.513Z",
+    "shards": 0,
+    "todo": 0,
+    "processed": 0,
+    "left": 0,
+    "limited": false,
+    "stalls": 0,
+    "outcomes": {}
+  }
+}
