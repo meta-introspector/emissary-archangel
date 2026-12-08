@@ -915,5 +915,291 @@
     "collisions": [
       "Submodule.exists_pow_smul_mem_of_isLocalized_radical"
     ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Families/OpensBaseChange.lean": {
+    "checkedAt": "2026-12-08T04:59:08.179Z",
+    "collisions": [
+      "AlgebraicGeometry.DerivedCategory.Families.SchemeBaseChange"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Affine/Comparison.lean": {
+    "checkedAt": "2026-12-08T07:33:07.407Z",
+    "collisions": [
+      "AlgebraicGeometry.Scheme.Modules.basicOpenRestriction",
+      "TopCat.Presheaf.stalkFunctor_map_surjective_of_isBasis"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Families/ResidueFiber.lean": {
+    "checkedAt": "2026-12-08T04:17:29.134Z",
+    "collisions": [
+      "AlgebraicGeometry.DerivedCategory.Families.SchemeBaseChange",
+      "CategoryTheory.GrothendieckPresentation"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Coherent/Affine/Comparison.lean": {
+    "checkedAt": "2026-12-08T05:19:40.696Z",
+    "collisions": [
+      "TopologicalSpace.Opens.hasBinaryProducts",
+      "AlgebraicGeometry.Scheme.Modules.IsCoherent"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/Lift.lean": {
+    "checkedAt": "2026-12-08T04:46:30.158Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/ShiftIso.lean": {
+    "checkedAt": "2026-12-08T05:52:57.452Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/Adjunction.lean": {
+    "checkedAt": "2026-12-08T06:17:58.669Z",
+    "collisions": [
+      "CategoryTheory.extAdjunctionMap",
+      "CategoryTheory.extComparisonMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Embedding/StupidTruncGE.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T06:51:52.892Z"
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/Bounded.lean": {
+    "checkedAt": "2026-12-08T06:51:53.256Z",
+    "collisions": [
+      "CochainComplex.bounded"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyLocalization.lean": {
+    "checkedAt": "2026-12-08T07:22:14.194Z",
+    "collisions": [
+      "IsLocalizedModule.boundaryToCycles"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/GradedModule/Localization.lean": {
+    "checkedAt": "2026-12-08T07:22:21.148Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/LaurentFinite.lean": {
+    "checkedAt": "2026-12-08T08:11:38.976Z",
+    "collisions": [
+      "Finsupp.natToIntExponent"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc/AffineLocalizationPullback.lean": {
+    "checkedAt": "2026-12-08T03:09:59.963Z",
+    "collisions": [
+      "CategoryTheory.Adjunction.mapHomologicalComplex"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Families/KProjectivePullback.lean": {
+    "checkedAt": "2026-12-08T03:13:07.089Z",
+    "collisions": [
+      "AlgebraicGeometry.DerivedCategory.Families.SchemeBaseChange",
+      "AlgebraicGeometry.DerivedCategory.SchemeDerivedCategory"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Families/Theorem53.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T03:54:34.923Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Affine/Extension.lean": {
+    "checkedAt": "2026-12-08T04:28:21.437Z",
+    "collisions": [
+      "AlgebraicGeometry.tilde.exists_pow_smul_eq_zero",
+      "AlgebraicGeometry.Scheme.Modules.tildeΓSectionEquiv",
+      "AlgebraicGeometry.tilde.exists_pow_smul_eq_toOpen"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Flat.lean": {
+    "checkedAt": "2026-12-08T04:47:58.469Z",
+    "collisions": [
+      "CategoryTheory.Limits.preservesColimit_comp_left"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Pullback/AffineSpec.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T04:54:22.010Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Pushforward/BaseChange.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T05:47:20.121Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Modules/Tensor/Monoidal.lean": {
+    "checkedAt": "2026-12-08T06:20:08.433Z",
+    "collisions": [
+      "AlgebraicGeometry.Scheme.Modules.tensorObj"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Moduli/Quot/Basic.lean": {
+    "checkedAt": "2026-12-08T06:20:22.615Z",
+    "collisions": [
+      "AlgebraicGeometry.ModuleQuotient"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Moduli/Semistability/SchemeProbes.lean": {
+    "checkedAt": "2026-12-08T06:20:23.552Z",
+    "collisions": [
+      "CategoryTheory.Triangulated.WeakStabilityCondition.Families.ChargeProbe"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Core/Definitions.lean": {
+    "checkedAt": "2026-12-08T06:20:24.394Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Examples/Fourfold/ProjectiveSpaceWalls.lean": {
+    "checkedAt": "2026-12-08T06:20:29.531Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData",
+      "CategoryTheory.Triangulated.WeakStabilityCondition.StabilityCondition.Wall.ChargeFamily"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Examples/Threefold/ProjectiveSpaceWalls.lean": {
+    "checkedAt": "2026-12-08T06:30:23.106Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData",
+      "CategoryTheory.Triangulated.WeakStabilityCondition.StabilityCondition.Wall.ChargeFamily"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/GrothendieckGroup/EulerPairing.lean": {
+    "checkedAt": "2026-12-08T06:31:41.077Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Models/DimensionZero/Point.lean": {
+    "checkedAt": "2026-12-08T06:31:51.359Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.Examples.pointPiece",
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Models/Fourfold/CalabiYau.lean": {
+    "checkedAt": "2026-12-08T06:31:59.957Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Models/Fourfold/ProjectiveSpace.lean": {
+    "checkedAt": "2026-12-08T06:32:09.452Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Models/Threefold/ProjectiveSpace.lean": {
+    "checkedAt": "2026-12-08T06:32:18.192Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Mukai/Integral.lean": {
+    "checkedAt": "2026-12-08T06:32:25.932Z",
+    "collisions": [
+      "Mukai.RealExtension",
+      "Mukai.pairing"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Numerical/Specializations/Threefold.lean": {
+    "checkedAt": "2026-12-08T06:32:33.499Z",
+    "collisions": [
+      "AlgebraicGeometry.Numerical.NumericalRingData"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/QuasiAbelian.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T08:09:55.966Z"
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/PhaseGeometry.lean": {
+    "checkedAt": "2026-12-08T08:10:01.182Z",
+    "collisions": [
+      "CategoryTheory.semiClosedUpperHalfPlane"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Slope.lean": {
+    "checkedAt": "2026-12-08T08:10:04.031Z",
+    "collisions": [
+      "CategoryTheory.GrothendieckPresentation",
+      "CategoryTheory.semiClosedUpperHalfPlane"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Truncation.lean": {
+    "checkedAt": "2026-12-08T08:10:13.966Z",
+    "collisions": [
+      "CategoryTheory.semiClosedUpperHalfPlane"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Uniqueness/Tail.lean": {
+    "checkedAt": "2026-12-08T08:10:17.899Z",
+    "collisions": [
+      "CategoryTheory.semiClosedUpperHalfPlane"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Weak/CutoffSlope.lean": {
+    "checkedAt": "2026-12-08T08:10:22.029Z",
+    "collisions": [
+      "CategoryTheory.semiClosedUpperHalfPlane",
+      "CategoryTheory.GrothendieckPresentation"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Weak/HarderNarasimhan.lean": {
+    "checkedAt": "2026-12-08T08:10:32.010Z",
+    "collisions": [
+      "CategoryTheory.GrothendieckPresentation",
+      "CategoryTheory.semiClosedUpperHalfPlane"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Abelian/Stability/Weak/SlopeTransport.lean": {
+    "checkedAt": "2026-12-08T08:10:37.782Z",
+    "collisions": [
+      "CategoryTheory.Triangulated.not_isZero_inverse_obj",
+      "CategoryTheory.GrothendieckPresentation",
+      "CategoryTheory.semiClosedUpperHalfPlane",
+      "CategoryTheory.Triangulated.WeakSlopeData.congr"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/GrothendieckGroup/Functorial.lean": {
+    "checkedAt": "2026-12-08T08:11:02.498Z",
+    "collisions": [
+      "CategoryTheory.GrothendieckPresentation"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean": {
+    "checkedAt": "2026-12-08T08:11:05.643Z",
+    "collisions": [
+      "CategoryTheory.Limits.Sigma.sum_π_ι_eq_id_of_isZero_all",
+      "CategoryTheory.Limits.Sigma.isZero_of_sum_π_ι_eq_id_of_not_mem_all"
+    ]
+  },
+  "DerivedAlgGeo/CategoryTheory/Linear/SerreFunctor/Conjugation.lean": {
+    "checkedAt": "2026-12-08T08:11:12.349Z",
+    "collisions": [
+      "CategoryTheory.SerreFunctor.HomFinite"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/Cech/TopDegree.lean": {
+    "checkedAt": "2026-12-08T03:55:01.987Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc/Affine.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T04:42:13.640Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc/AffineNonflatExample.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T05:14:56.835Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Divisors/Cartier.lean": {
+    "checkedAt": "2026-12-08T08:08:52.176Z",
+    "collisions": [
+      "AlgebraicGeometry.Scheme.localUnitHom"
+    ]
   }
 }
