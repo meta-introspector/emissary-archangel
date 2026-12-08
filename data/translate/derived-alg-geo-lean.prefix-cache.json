@@ -1,0 +1,919 @@
+{
+  "DerivedAlgGeo/Algebra/Category/Grp/Products.lean": {
+    "checkedAt": "2026-12-07T21:13:10.972Z",
+    "collisions": [
+      "AddCommGrpCat.productCone"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/LinearDual/Exact.lean": {
+    "checkedAt": "2026-12-07T21:13:11.836Z",
+    "collisions": [
+      "ModuleCat.linearDualFunctor"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Generator.lean": {
+    "checkedAt": "2026-12-07T21:29:40.489Z",
+    "collisions": [
+      "PresheafOfModules.hasExactColimitsOfShape"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Extensions.lean": {
+    "checkedAt": "2026-12-07T21:33:07.912Z",
+    "collisions": [
+      "CategoryTheory.Limits.preservesColimit_comp_left",
+      "SheafOfModules.overUnitIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Exact/Sequence.lean": {
+    "checkedAt": "2026-12-07T22:37:25.814Z",
+    "collisions": [
+      "Function.Exact.finrank_eq_finrank_range_add_finrank_range"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Shift.lean": {
+    "checkedAt": "2026-12-07T22:57:41.987Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/CohomologyObjectProperty/HomVanishing.lean": {
+    "checkedAt": "2026-12-07T22:57:50.194Z",
+    "collisions": [
+      "DerivedCategory.hom_singleFunctor_eq_zero_of_ext_subsingleton",
+      "DerivedCategory.cohomologyIn"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/ExactFunctor.lean": {
+    "checkedAt": "2026-12-07T22:57:55.076Z",
+    "collisions": [
+      "CategoryTheory.Adjunction.mapHomologicalComplex"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/ExactFunctor/Bounded.lean": {
+    "checkedAt": "2026-12-07T22:57:58.213Z",
+    "collisions": [
+      "CategoryTheory.Adjunction.mapHomologicalComplex",
+      "CategoryTheory.Functor.mapDerivedCategory_map_bijective_iff_of_iso_left",
+      "CategoryTheory.Functor.mapDerivedCategory_map_bijective_iff_of_iso_right",
+      "CategoryTheory.Functor.mapDerivedCategory_map_bijective_shift_iff",
+      "CategoryTheory.Functor.mapDerivedCategory_map_bijective_single_iff_mapExt_bijective",
+      "DerivedCategory.cohomologyIn"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/AcyclicGenerators.lean": {
+    "checkedAt": "2026-12-07T22:58:13.393Z",
+    "collisions": [
+      "CategoryTheory.Ext.subsingleton_of_iso_left",
+      "CategoryTheory.Ext.subsingleton_biproduct_left",
+      "CategoryTheory.Ext.subsingleton_coproduct_left",
+      "CategoryTheory.Functor.bijective_mapExtAddHom_zero_iff",
+      "CategoryTheory.Functor.surjective_mapExtAddHom_of_generators"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/DimensionShift.lean": {
+    "checkedAt": "2026-12-07T22:58:17.728Z",
+    "collisions": [
+      "CategoryTheory.Abelian.Ext.postcomp_extClass_surjective"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyBoundedComplexLocalization.lean": {
+    "checkedAt": "2026-12-07T22:58:57.033Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyFiniteResolutionLocalization.lean": {
+    "checkedAt": "2026-12-07T22:59:15.812Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyLocalizationNaturality.lean": {
+    "checkedAt": "2026-12-07T22:59:20.312Z",
+    "collisions": [
+      "CochainComplex.HomComplex.derivedLocalizationComparison"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/KFlatResolution.lean": {
+    "checkedAt": "2026-12-07T22:59:20.722Z",
+    "collisions": [
+      "CategoryTheory.CochainComplex.IsKFlat",
+      "CategoryTheory.preservesColimitIso_naturality"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean": {
+    "checkedAt": "2026-12-07T23:48:50.262Z",
+    "collisions": [
+      "CategoryTheory.Functor.isIso_homologyZero_map_rightDerivedFunctorPlusUnit_of_isStrictlyGE_zero",
+      "CategoryTheory.Functor.rightDerivedFunctorPlusHomologyZeroSingleIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomologicalComplexLimits.lean": {
+    "checkedAt": "2026-12-07T23:49:01.505Z",
+    "collisions": [
+      "HomologicalComplex.sigmaXIso",
+      "CategoryTheory.ShortComplex.colimCocone",
+      "CategoryTheory.preservesColimitIso_naturality"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/DGEnhancement/KInjective.lean": {
+    "checkedAt": "2026-12-08T00:32:07.987Z",
+    "collisions": [
+      "CategoryTheory.Cdg",
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/DGEnhancement/Seam.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T01:03:19.944Z"
+  },
+  "DerivedAlgGeo/Algebra/Module/Localization/Kernels.lean": {
+    "checkedAt": "2026-12-08T01:03:22.034Z",
+    "collisions": [
+      "LinearMap.kerMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/Cech/Homotopy.lean": {
+    "checkedAt": "2026-12-08T01:03:22.535Z",
+    "collisions": [
+      "MvPolynomial.polynomialVariableCechDenominator",
+      "MvPolynomial.tupleExponent",
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/Cech/Primitive.lean": {
+    "checkedAt": "2026-12-08T01:05:30.403Z",
+    "collisions": [
+      "Finsupp.natToIntExponent",
+      "GradedModule.NumDenSameDeg",
+      "MvPolynomial.tupleExponent"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/NumericalPolynomial/Basic.lean": {
+    "checkedAt": "2026-12-08T01:06:56.653Z",
+    "collisions": [
+      "NumericalPolynomial.Lattice"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Order/NormalizedShift/Basic.lean": {
+    "checkedAt": "2026-12-08T01:07:08.587Z",
+    "collisions": [
+      "CategoryTheory.Triangulated.WeakStabilityCondition.StabilityCondition.GroupAction.NormalizedShift"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc/AffineDerivedEquivalence.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T01:15:25.833Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc/AffineKProjectivePseudofunctor.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T01:32:39.971Z"
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Cohomology.lean": {
+    "checkedAt": "2026-12-07T21:15:29.264Z",
+    "collisions": [
+      "AddCommGrpCat.uliftZMultiplesAddEquiv_comp"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Over.lean": {
+    "checkedAt": "2026-12-07T21:15:29.565Z",
+    "collisions": [
+      "SheafOfModules.overFunctor_obj"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Finite.lean": {
+    "checkedAt": "2026-12-07T21:15:32.843Z",
+    "collisions": [
+      "SheafOfModules.Presentation.isFinite_of_isIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Functor.lean": {
+    "checkedAt": "2026-12-07T21:37:36.081Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/LinearCopowerAdjunction.lean": {
+    "checkedAt": "2026-12-07T21:43:08.611Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/Cone.lean": {
+    "checkedAt": "2026-12-07T21:43:44.002Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/Functor.lean": {
+    "checkedAt": "2026-12-07T22:08:31.861Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/H0/Shift.lean": {
+    "checkedAt": "2026-12-07T23:30:13.697Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Whiskering.lean": {
+    "checkedAt": "2026-12-08T01:16:34.766Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/CohomologyObjectProperty/Termwise.lean": {
+    "checkedAt": "2026-12-08T01:17:19.302Z",
+    "collisions": [
+      "DerivedCategory.cohomologyIn"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/ExactFunctor/Coproducts.lean": {
+    "checkedAt": "2026-12-08T01:17:22.778Z",
+    "collisions": [
+      "CategoryTheory.ShortComplex.colimCocone"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/AcyclicComparison.lean": {
+    "checkedAt": "2026-12-08T01:17:23.109Z",
+    "collisions": [
+      "CategoryTheory.extComparisonMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/FiniteGenerators.lean": {
+    "checkedAt": "2026-12-08T01:17:36.544Z",
+    "collisions": [
+      "CategoryTheory.extAdjunctionMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyDegreeZeroLocalization.lean": {
+    "checkedAt": "2026-12-08T01:18:16.541Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyLinear.lean": {
+    "checkedAt": "2026-12-08T01:18:17.075Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Embedding/CochainComplex.lean": {
+    "checkedAt": "2026-12-08T01:18:17.396Z",
+    "collisions": [
+      "CochainComplex.truncLEToTruncLE"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomologicalComplexFiniteDescent.lean": {
+    "checkedAt": "2026-12-08T01:18:22.949Z",
+    "collisions": [
+      "Module.exists_finite_submodule_of_isLocalization"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Homotopy/FiniteCohomologyPresentationOfSupport.lean": {
+    "checkedAt": "2026-12-08T01:18:26.771Z",
+    "collisions": [
+      "CochainComplex.homologyModel"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Homotopy/ModuleCatFormality.lean": {
+    "checkedAt": "2026-12-08T01:18:27.131Z",
+    "collisions": [
+      "CochainComplex.homologyModel"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/DGEnhancement/Pretriangulated.lean": {
+    "checkedAt": "2026-12-08T01:21:59.035Z",
+    "collisions": [
+      "CategoryTheory.Cdg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyHomotopy.lean": {
+    "checkedAt": "2026-12-08T01:34:40.235Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyLinear.lean": {
+    "checkedAt": "2026-12-08T01:34:41.443Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cyclesLinearEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyNaturality.lean": {
+    "checkedAt": "2026-12-08T01:34:48.291Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cyclesLinearEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexPostcomp.lean": {
+    "checkedAt": "2026-12-08T01:35:07.483Z",
+    "collisions": [
+      "CochainComplex.HomComplex.postcompMap",
+      "CategoryTheory.Localization.SmallShiftedHom.mk₀_comp_mk₀'"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/SpectralSequence/ExtendHomologyNaturality.lean": {
+    "checkedAt": "2026-12-08T01:35:11.698Z",
+    "collisions": [
+      "HomologicalComplex.extendCyclesIso_naturality"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/GradedModule/PowersCongr.lean": {
+    "checkedAt": "2026-12-08T01:35:19.351Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/Localization/FiniteDescent.lean": {
+    "checkedAt": "2026-12-08T01:35:26.599Z",
+    "collisions": [
+      "Module.exists_finite_submodule_of_isLocalization"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/LocalizedModule/NestedSubmodule.lean": {
+    "checkedAt": "2026-12-08T01:52:04.133Z",
+    "collisions": [
+      "LocalizedModule.awayToAwayRightLinearMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/Cech/Basic.lean": {
+    "checkedAt": "2026-12-08T01:52:04.487Z",
+    "collisions": [
+      "MvPolynomial.polynomialGrading",
+      "MvPolynomial.polynomialVariableCechDenominator",
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/LaurentBlock.lean": {
+    "checkedAt": "2026-12-08T01:52:19.314Z",
+    "collisions": [
+      "MvPolynomial.intNegSupport",
+      "Finsupp.natToIntExponent",
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/LaurentHomotopy.lean": {
+    "checkedAt": "2026-12-08T01:52:58.680Z",
+    "collisions": [
+      "MvPolynomial.monomial_mul_divMonomial_cancel",
+      "Finsupp.natToIntExponent",
+      "MvPolynomial.laurentHomotopy_split",
+      "MvPolynomial.laurentHomotopy_back",
+      "MvPolynomial.polynomialGrading",
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/SaturatedQuotient.lean": {
+    "checkedAt": "2026-12-08T01:53:18.320Z",
+    "collisions": [
+      "AddSubgroup.saturation"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/ClosedImmersion.lean": {
+    "checkedAt": "2026-12-08T01:53:25.766Z",
+    "collisions": [
+      "AlgebraicGeometry.Scheme.Modules.toSheaf"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/Derived/UnitExt.lean": {
+    "checkedAt": "2026-12-08T01:53:28.226Z",
+    "collisions": [
+      "AddCommGrpCat.uliftZMultiplesAddEquiv_comp"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/Finiteness/FiniteDimensional.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T01:53:32.015Z"
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/DerivedCategory/Dqc.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T02:03:35.455Z"
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/ProjectiveResolution.lean": {
+    "checkedAt": "2026-12-07T21:12:50.654Z",
+    "collisions": [
+      "FGModuleCat.exists_finFree_epi"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Over.lean": {
+    "checkedAt": "2026-12-07T21:12:56.799Z",
+    "collisions": [
+      "SheafOfModules.Presentation.over"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Bifunctor.lean": {
+    "checkedAt": "2026-12-07T21:13:22.126Z",
+    "collisions": [
+      "HomologicalComplex₂.isColimitTotalFunctorMapCocone"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/H0.lean": {
+    "checkedAt": "2026-12-07T21:14:10.100Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/HorizontalComposition.lean": {
+    "checkedAt": "2026-12-07T21:21:25.489Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/LinearHomFunctor.lean": {
+    "checkedAt": "2026-12-07T21:25:02.792Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Model/Shift.lean": {
+    "checkedAt": "2026-12-07T21:25:03.587Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/NaturalTransformationH0.lean": {
+    "checkedAt": "2026-12-07T21:35:21.879Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/CohomologyObjectProperty/Bounded.lean": {
+    "checkedAt": "2026-12-07T23:36:28.663Z",
+    "collisions": [
+      "DerivedCategory.cohomologyIn"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Heart.lean": {
+    "checkedAt": "2026-12-07T23:36:30.209Z",
+    "collisions": [
+      "DerivedCategory.heart_singleFunctor_obj"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/SingleTriangle.lean": {
+    "checkedAt": "2026-12-07T23:36:32.087Z",
+    "collisions": [
+      "CategoryTheory.ShortComplex.ShortExact.singleTriangle.map_id",
+      "CategoryTheory.ShortComplex.ShortExact.singleTriangle.map_comp"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomologicalComplexLeftExact.lean": {
+    "checkedAt": "2026-12-07T23:36:32.705Z",
+    "collisions": [
+      "CategoryTheory.Functor.mapCochainComplexHomologyZeroIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/Coproducts.lean": {
+    "checkedAt": "2026-12-07T23:36:33.014Z",
+    "collisions": [
+      "HomotopyCategory.cofanDesc",
+      "HomologicalComplex.sigmaXIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyHomotopyNaturality.lean": {
+    "checkedAt": "2026-12-07T23:36:49.559Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cochainLocalizedMap",
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyIntLocalization.lean": {
+    "checkedAt": "2026-12-07T23:37:27.085Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cyclesLinearEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/SpectralSequence/FilteredTotalComplexAdjacentCore.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-07T23:37:36.616Z"
+  },
+  "DerivedAlgGeo/Algebra/Homology/SpectralSequence/TotalFlipNaturality.lean": {
+    "checkedAt": "2026-12-07T23:37:37.063Z",
+    "collisions": [
+      "HomologicalComplex₂.flipMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/TotalComplex.lean": {
+    "checkedAt": "2026-12-07T23:37:40.959Z",
+    "collisions": [
+      "HomologicalComplex₂.isColimitTotalFunctorMapCocone",
+      "CategoryTheory.Limits.Sigma.sum_π_ι_eq_id_of_isZero_all"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/GradedModule/Shift.lean": {
+    "checkedAt": "2026-12-07T23:47:03.118Z",
+    "collisions": [
+      "GradedModule.natShift",
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/Localization/FixedTerminalThreeTerm.lean": {
+    "checkedAt": "2026-12-07T23:47:12.474Z",
+    "collisions": [
+      "Module.exists_finite_submodule_of_isLocalization"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/LocalizedModule/NestedSubmoduleLeft.lean": {
+    "checkedAt": "2026-12-08T00:03:20.912Z",
+    "collisions": [
+      "LocalizedModule.awayToAwayLeftLinearMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/LocalizedModule/TwoChartSubmodule.lean": {
+    "checkedAt": "2026-12-08T00:51:24.602Z",
+    "collisions": [
+      "Submodule.exists_fg_two_away_localized_submodule_of_overlap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/DivMonomial.lean": {
+    "checkedAt": "2026-12-08T00:51:24.873Z",
+    "collisions": [
+      "Finsupp.degree_eq_weight_one_apply",
+      "MvPolynomial.divMonomial_monomial_mul_add",
+      "MvPolynomial.divMonomial_monomial_mul_comm",
+      "MvPolynomial.divMonomial_single_mem_homogeneousSubmodule",
+      "MvPolynomial.X_pow_mul_divMonomial_single",
+      "MvPolynomial.X_pow_dvd_of_cross_mul",
+      "MvPolynomial.eq_zero_of_X_pow_dvd_of_isHomogeneous_of_lt"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Order/NormalizedShift/UniformContinuity.lean": {
+    "checkedAt": "2026-12-08T00:51:27.382Z",
+    "collisions": [
+      "CategoryTheory.Triangulated.WeakStabilityCondition.StabilityCondition.GroupAction.NormalizedShift"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/RelativeNumerical/Overlattice.lean": {
+    "checkedAt": "2026-12-08T00:51:28.882Z",
+    "collisions": [
+      "DerivedAlgGeo.Algebra.RelativeNumerical.EtaImage",
+      "DerivedAlgGeo.Algebra.RelativeNumerical.FiberSum"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/Cech/NegativeTwist.lean": {
+    "checkedAt": "2026-12-08T00:51:37.304Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Exactness.lean": {
+    "checkedAt": "2026-12-07T21:10:38.179Z",
+    "collisions": [
+      "CategoryTheory.Limits.preservesColimit_comp_left"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/GeneratingSections.lean": {
+    "checkedAt": "2026-12-07T21:27:05.058Z",
+    "collisions": [
+      "SheafOfModules.GeneratingSections.isIso_ofEpi_π"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/CochainComplexFiniteProjectiveResolution.lean": {
+    "checkedAt": "2026-12-07T21:27:05.674Z",
+    "collisions": [
+      "FGModuleCat.exists_finFree_epi"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Copower.lean": {
+    "checkedAt": "2026-12-07T21:47:14.767Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Linear.lean": {
+    "checkedAt": "2026-12-07T22:22:52.804Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/FunctorCategory.lean": {
+    "checkedAt": "2026-12-08T00:18:05.235Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Localization.lean": {
+    "checkedAt": "2026-12-07T21:15:10.747Z",
+    "collisions": [
+      "ModuleCat.extendScalarsLocalizationIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Isomorphism.lean": {
+    "checkedAt": "2026-12-07T21:15:11.205Z",
+    "collisions": [
+      "SheafOfModules.QuasicoherentData.ofIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/LinearCopower.lean": {
+    "checkedAt": "2026-12-07T21:19:52.649Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/LinearCopowerUnit.lean": {
+    "checkedAt": "2026-12-07T21:40:48.520Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Model/Complexes.lean": {
+    "checkedAt": "2026-12-07T21:40:48.866Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Model/LinearCopower.lean": {
+    "checkedAt": "2026-12-07T21:45:07.675Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct",
+      "CategoryTheory.Cdg"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/NaturalTransformation.lean": {
+    "checkedAt": "2026-12-07T21:52:17.525Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/Basic.lean": {
+    "checkedAt": "2026-12-07T22:01:02.963Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/HomogeneousLift.lean": {
+    "checkedAt": "2026-12-07T23:54:15.285Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/ObjectTwist.lean": {
+    "checkedAt": "2026-12-07T23:56:28.968Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/CohomologyObjectProperty.lean": {
+    "checkedAt": "2026-12-08T00:27:24.318Z",
+    "collisions": [
+      "DerivedCategory.cohomologyIn"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/Ext/InjectiveResolutionNaturality.lean": {
+    "checkedAt": "2026-12-08T00:27:26.405Z",
+    "collisions": [
+      "CategoryTheory.InjectiveResolution.descHom",
+      "CategoryTheory.Localization.SmallShiftedHom.mk₀_comp_mk₀'"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyFiniteReplacementLocalization.lean": {
+    "checkedAt": "2026-12-08T00:27:52.238Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyIntLocalization.lean": {
+    "checkedAt": "2026-12-08T00:28:03.885Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/KProjective.lean": {
+    "checkedAt": "2026-12-08T00:28:04.294Z",
+    "collisions": [
+      "CategoryTheory.kProjectiveHomotopy"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/EulerCharacteristic.lean": {
+    "checkedAt": "2026-12-08T00:28:05.252Z",
+    "collisions": [
+      "GradedObject.finrankSupport_eq_support_intCast",
+      "Module.support_finrank_range_subset",
+      "Function.Exact.finrank_eq_finrank_range_add_finrank_range"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/DGEnhancement/KProjective.lean": {
+    "checkedAt": "2026-12-08T00:31:12.882Z",
+    "collisions": [
+      "CategoryTheory.Cdg",
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/GradedModule/TwistLocalization.lean": {
+    "checkedAt": "2026-12-08T00:34:48.407Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg",
+      "GradedModule.DegreeZeroLocalization.natShiftToSelfLinearMap",
+      "GradedModule.natShift"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/Localization/Cohomology.lean": {
+    "checkedAt": "2026-12-08T00:54:54.589Z",
+    "collisions": [
+      "IsLocalizedModule.boundaryToCycles"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/Localization/FixedTargetArrow.lean": {
+    "checkedAt": "2026-12-08T00:55:01.729Z",
+    "collisions": [
+      "Module.exists_finite_submodule_of_isLocalization"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/LocalizedModule/Submodule.lean": {
+    "checkedAt": "2026-12-08T00:55:02.011Z",
+    "collisions": [
+      "Submodule.exists_fg_localized_submodule"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/Cech/Finite.lean": {
+    "checkedAt": "2026-12-08T00:55:08.739Z",
+    "collisions": [
+      "GradedModule.NumDenSameDeg",
+      "Finsupp.natToIntExponent"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/MvPolynomial/LaurentBasis.lean": {
+    "checkedAt": "2026-12-08T00:55:23.846Z",
+    "collisions": [
+      "MvPolynomial.polynomialGrading",
+      "MvPolynomial.monomial_one_pow",
+      "MvPolynomial.monomial_one_ne_zero",
+      "GradedModule.NumDenSameDeg",
+      "GradedModule.natShift",
+      "Finsupp.natToIntExponent",
+      "MvPolynomial.IsPolynomialTwist"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/RelativeNumerical/Basic.lean": {
+    "checkedAt": "2026-12-08T00:55:55.770Z",
+    "collisions": [
+      "DerivedAlgGeo.Algebra.RelativeNumerical.FiberSum",
+      "AddSubgroup.saturation"
+    ]
+  },
+  "DerivedAlgGeo/AlgebraicGeometry/Cohomology/Derived/AffineRGammaPlus.lean": {
+    "checkedAt": "2026-12-08T00:56:39.941Z",
+    "collisions": [
+      "CategoryTheory.Functor.isIso_homologyZero_map_rightDerivedFunctorPlusUnit_of_isStrictlyGE_zero"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/FGModuleCat/Projective.lean": {
+    "checkedAt": "2026-12-07T21:09:02.351Z",
+    "collisions": [
+      "FGModuleCat.exists_finFree_epi",
+      "FGModuleCat.projective_of_finFree"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/Grp/ForgetCorepresentable.lean": {
+    "checkedAt": "2026-12-07T21:09:02.953Z",
+    "collisions": [
+      "AddCommGrpCat.uliftZMultiplesAddEquiv_comp"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/Grp/Preadditive.lean": {
+    "checkedAt": "2026-12-07T21:09:03.239Z",
+    "collisions": [
+      "AddCommGrpCat.hom_sum_apply"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/LinearDual/Basic.lean": {
+    "checkedAt": "2026-12-07T21:09:03.806Z",
+    "collisions": [
+      "ModuleCat.linearDualFunctor"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Invertible.lean": {
+    "checkedAt": "2026-12-07T21:09:07.874Z",
+    "collisions": [
+      "SheafOfModules.LocalGeneratorsData.ofIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Locality.lean": {
+    "checkedAt": "2026-12-07T21:25:26.388Z",
+    "collisions": [
+      "SheafOfModules.Presentation.over"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Category/ModuleCat/Sheaf/Presentation/Transport.lean": {
+    "checkedAt": "2026-12-07T21:28:32.968Z",
+    "collisions": [
+      "SheafOfModules.Presentation.isFinite_of_isIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Finsupp/LaurentExponent.lean": {
+    "checkedAt": "2026-12-07T21:28:35.045Z",
+    "collisions": [
+      "Finsupp.natToIntExponent"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/FullSubcategory.lean": {
+    "checkedAt": "2026-12-07T21:28:37.184Z",
+    "collisions": [
+      "CategoryTheory.DGFullSubcategory",
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Opposite.lean": {
+    "checkedAt": "2026-12-07T22:35:29.994Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct",
+      "CategoryTheory.DGCategory.opStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/HomogeneousShift.lean": {
+    "checkedAt": "2026-12-08T01:10:26.605Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Pretriangulated/Rotate.lean": {
+    "checkedAt": "2026-12-08T01:14:36.429Z",
+    "collisions": [
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DGCategory/Product.lean": {
+    "checkedAt": "2026-12-08T01:22:42.381Z",
+    "collisions": [
+      "CategoryTheory.prodD",
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/BoundedAboveProjective.lean": {
+    "checkedAt": "2026-12-08T01:22:47.768Z",
+    "collisions": [
+      "CategoryTheory.kProjectiveHomotopy"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/BoundedHeart.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T01:22:53.893Z"
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/FGModuleCatInclusion.lean": {
+    "checkedAt": "2026-12-08T01:23:05.745Z",
+    "collisions": [
+      "CategoryTheory.Ext.subsingleton_of_iso_left"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomComplexCohomologyLocalization.lean": {
+    "checkedAt": "2026-12-08T01:24:21.490Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cohomologyClassHomotopyAddEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/HomFinite.lean": {
+    "status": "broken",
+    "checkedAt": "2026-12-08T02:00:42.189Z"
+  },
+  "DerivedAlgGeo/Algebra/Homology/DerivedCategory/ModuleCatLocalization.lean": {
+    "checkedAt": "2026-12-08T02:00:42.845Z",
+    "collisions": [
+      "ModuleCat.extendScalarsLocalizationIso"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Homotopy/FiniteCohomologyPresentation.lean": {
+    "checkedAt": "2026-12-08T02:00:43.149Z",
+    "collisions": [
+      "CochainComplex.finiteCohomologyModel"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/Homotopy/HomologyModel.lean": {
+    "checkedAt": "2026-12-08T02:00:45.052Z",
+    "collisions": [
+      "CochainComplex.homologyModel"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/DGEnhancement/ShiftComparison.lean": {
+    "checkedAt": "2026-12-08T02:00:48.614Z",
+    "collisions": [
+      "CategoryTheory.Cdg",
+      "CategoryTheory.DGCategoryStruct"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexCohomologyClassLocalization.lean": {
+    "checkedAt": "2026-12-08T02:01:19.871Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cochainLocalizedMap",
+      "CochainComplex.HomComplex.cyclesLinearEquiv"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/HomotopyCategory/HomComplexLocalization.lean": {
+    "checkedAt": "2026-12-08T02:18:45.461Z",
+    "collisions": [
+      "CochainComplex.HomComplex.cochainLocalizedMap"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Homology/ShortComplex/Limits.lean": {
+    "checkedAt": "2026-12-08T02:19:33.851Z",
+    "collisions": [
+      "CategoryTheory.ShortComplex.colimCocone"
+    ]
+  },
+  "DerivedAlgGeo/Algebra/Module/LocalizedRadical.lean": {
+    "checkedAt": "2026-12-08T02:19:34.148Z",
+    "collisions": [
+      "Submodule.exists_pow_smul_mem_of_isLocalized_radical"
+    ]
+  }
+}
